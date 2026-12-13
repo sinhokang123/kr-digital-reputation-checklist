@@ -1,0 +1,248 @@
+{
+  "dataset": "디지털 기록·권리침해 표준 용어집 34선 (2026)",
+  "source": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91",
+  "publisher": "디지털장의사 어바웃어스 (AboutUs)",
+  "license": "CC BY 4.0",
+  "lastUpdated": "2026-12-14",
+  "totalTerms": 34,
+  "terms": [
+    {
+      "id": "term-1",
+      "index": 1,
+      "name": "검색 반영 요청",
+      "description": "원본 게시물이 삭제·수정됐는데 검색결과에 옛 정보가 남아 있을 때, 검색 서비스에 갱신을 요청하는 절차입니다. 검색은 실시간이 아니라 수집해 둔 사본을 보여주므로, 원본과 검색 사이의 시차를 줄이는 창구라 할 수 있습니다. 실무에서는 원본 삭제를 먼저 확인한 뒤에 요청해야 처리가 됩니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-1"
+    },
+    {
+      "id": "term-2",
+      "index": 2,
+      "name": "게시중단",
+      "description": "권리를 침해한다고 신고된 게시물의 노출을 플랫폼이 중단하는 조치를 통칭합니다. 저작권 침해 신고에 따른 복제·전송 중단, 명예훼손 등 신고에 따른 임시조치처럼 근거 법에 따라 절차와 효과가 다릅니다. '삭제'가 아니라 '노출 중단'이어서 게시물 자체는 남아 있을 수 있다는 점을 구분해야 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-2"
+    },
+    {
+      "id": "term-3",
+      "index": 3,
+      "name": "권리침해 신고",
+      "description": "명예훼손, 초상권·저작권 침해처럼 권리를 침해하는 게시물에 대해 플랫폼에 조치를 요청하는 공식 절차입니다. 대부분의 포털과 SNS가 전용 신고 창구를 운영합니다. 본인(또는 대리인) 확인과 침해 사실의 소명이 처리의 핵심 요건입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-3"
+    },
+    {
+      "id": "term-4",
+      "index": 4,
+      "name": "노인덱스(noindex)",
+      "description": "페이지 운영자가 검색엔진에 '이 페이지를 색인하지 말라'고 표시하는 기술적 신호입니다. 페이지 자체는 남지만 검색결과에서는 빠집니다. 언론사가 기사를 삭제하는 대신 검색 노출만 차단하는 방식으로 쓰이기도 합니다. 삭제 협의가 어려운 사안에서 절충안으로 등장하는 단어입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-4"
+    },
+    {
+      "id": "term-5",
+      "index": 5,
+      "name": "노출 표면",
+      "description": "같은 내용이 사용자의 눈에 닿는 각각의 지점을 가리키는 실무 용어입니다. 게시물 원문, 검색결과의 제목과 요약, 썸네일, SNS 공유 카드가 모두 별개의 표면입니다. 원본 하나를 지워도 표면마다 지워지는 속도가 달라, 점검은 표면 단위로 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-5"
+    },
+    {
+      "id": "term-6",
+      "index": 6,
+      "name": "도메인",
+      "description": "사이트의 주소 이름입니다(example.com 형식). 같은 내용이 도메인만 바꿔 복제되면 검색과 신고 절차에서 별개의 대상이 됩니다. 미러 사이트를 추적할 때의 기본 식별 단위이며, 도메인의 등록 정보가 운영 주체를 가늠하는 단서가 되기도 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-6"
+    },
+    {
+      "id": "term-7",
+      "index": 7,
+      "name": "디엠시에이(DMCA)",
+      "description": "미국 저작권법의 온라인 침해 대응 절차로, 권리자의 통지에 따라 호스팅·플랫폼이 침해물을 내리는 구조입니다. 해외 사이트에 올라간 콘텐츠를 저작권 근거로 삭제 요청할 때 흔히 쓰이는 경로입니다. 본인이 직접 촬영한 사진·영상의 무단 게시에 적용을 검토할 수 있습니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-7"
+    },
+    {
+      "id": "term-8",
+      "index": 8,
+      "name": "로봇 배제 표준(robots.txt)",
+      "description": "사이트 운영자가 크롤러에게 수집해도 되는 범위를 알리는 약속 파일입니다. 법적 강제력은 없지만 주요 검색엔진의 크롤러는 통상 이를 따릅니다. 어떤 페이지가 검색에 잡히지 않는 이유를 설명할 때 자주 등장하는 개념입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-8"
+    },
+    {
+      "id": "term-9",
+      "index": 9,
+      "name": "마스킹",
+      "description": "이름·얼굴·차량번호 같은 식별 정보를 가림 처리하는 것입니다. 게시물 전체의 삭제가 어려울 때 식별성만 제거하는 절충안으로 쓰입니다. 기사 정정 협의에서 실명을 이니셜로 바꾸는 방식이 대표적입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-9"
+    },
+    {
+      "id": "term-10",
+      "index": 10,
+      "name": "명예훼손",
+      "description": "구체적인 사실 또는 허위 사실을 드러내어 다른 사람의 사회적 평가를 떨어뜨리는 행위입니다. 한국 법은 적시한 내용이 사실인 경우에도 명예훼손이 성립할 수 있다고 정하고 있어, '사실이니까 괜찮다'는 통념과 다릅니다. 온라인 게시물에는 정보통신망법이 적용될 수 있습니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-10"
+    },
+    {
+      "id": "term-11",
+      "index": 11,
+      "name": "모욕",
+      "description": "구체적 사실의 적시 없이 경멸적 표현으로 사람의 명예를 깎아내리는 행위입니다. 사실을 드러냈는지 여부가 명예훼손과의 구분 기준이 됩니다. 욕설·비하 댓글이 전형적인 예이며, 신고서에 두 죄명을 구분해 쓰면 처리가 빨라집니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-11"
+    },
+    {
+      "id": "term-12",
+      "index": 12,
+      "name": "미러링",
+      "description": "사이트나 게시물 전체를 복제해 다른 서버에 똑같이 띄워 두는 것입니다. 원본이 삭제돼도 미러는 남으므로 별도의 추적·대응 대상이 됩니다. 운영자가 불분명하거나 해외 서버인 경우가 많아 대응 난이도가 높은 편입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-12"
+    },
+    {
+      "id": "term-13",
+      "index": 13,
+      "name": "백링크",
+      "description": "다른 페이지에서 어떤 페이지로 걸어 둔 링크입니다. 백링크가 많을수록 검색 노출이 올라가는 경향이 있어, 문제 게시물의 확산 정도를 가늠하는 단서가 됩니다. 삭제 후에는 링크를 걸었던 페이지들을 따라가 사본을 찾는 경로가 되기도 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-13"
+    },
+    {
+      "id": "term-14",
+      "index": 14,
+      "name": "변형본",
+      "description": "원본에서 파생된 모든 사본을 묶어 부르는 실무 용어입니다. 그대로 옮긴 재업로드, 화면을 찍은 캡처, 일부를 잘라 붙인 짜깁기, 사이트째 복제한 미러가 모두 포함됩니다. 삭제 후 감시의 실제 대상은 원본이 아니라 변형본입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-14"
+    },
+    {
+      "id": "term-15",
+      "index": 15,
+      "name": "사실적시 명예훼손",
+      "description": "허위가 아닌 사실을 드러낸 경우에 성립하는 명예훼손을 가리키는 말입니다. 한국 법은 일정한 경우 사실의 적시도 처벌 대상으로 정하되, 진실한 사실로서 오로지 공공의 이익에 관한 때에는 처벌하지 않는 구조를 두고 있습니다. 폭로성 게시물 사안에서 자주 다투어지는 지점입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-15"
+    },
+    {
+      "id": "term-16",
+      "index": 16,
+      "name": "색인",
+      "description": "검색엔진이 수집한 페이지를 검색 가능한 목록에 올려 두는 일, 또는 그 목록 자체입니다. 색인에 있어야 검색결과에 나옵니다. 원본을 지워도 색인이 갱신되기 전까지 검색에 남는 이유가 여기에 있습니다. '색인 제거 요청'은 이 목록에서 항목을 내려 달라는 요청입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-16"
+    },
+    {
+      "id": "term-17",
+      "index": 17,
+      "name": "소명",
+      "description": "신고나 이의 절차에서 자신의 주장이 사실임을 자료와 함께 설명하는 일입니다. 권리침해 신고의 처리 속도와 결과는 소명의 구체성에 크게 좌우됩니다. '어느 부분이, 어떤 권리를, 어떻게 침해하는지'를 짚어 쓰는 것이 핵심입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-17"
+    },
+    {
+      "id": "term-18",
+      "index": 18,
+      "name": "스니펫",
+      "description": "검색결과에서 페이지를 설명하는 요약 부분입니다. Google 검색 센터 문서는 제목 링크와 날짜를 스니펫과 따로 구분합니다. 검색엔진이 수집 시점의 저장본에서 만들어 내므로, 원본이 수정·삭제된 뒤에도 옛 문구가 한동안 남을 수 있습니다. '지웠는데 검색에 보인다'는 호소의 상당수가 스니펫 잔존입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-18"
+    },
+    {
+      "id": "term-19",
+      "index": 19,
+      "name": "씨디엔(CDN)",
+      "description": "이미지·영상 같은 파일을 빠르게 전송하기 위해 여러 곳에 분산해 둔 서버망입니다. 많은 사이트가 글과 이미지를 분리해 이미지는 CDN에 올립니다. 게시글을 지워도 CDN 위의 이미지 파일이 살아 있으면 이미지 검색에 잔상이 남을 수 있습니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-19"
+    },
+    {
+      "id": "term-20",
+      "index": 20,
+      "name": "아카이브",
+      "description": "웹페이지를 특정 시점의 상태로 보존하는 일, 또는 그런 보존 서비스를 가리킵니다. 원본이 삭제돼도 아카이브에 저장된 사본은 남습니다. 잔존을 점검할 때 검색엔진과 별도로 확인해야 하는 영역입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-20"
+    },
+    {
+      "id": "term-21",
+      "index": 21,
+      "name": "이의제기",
+      "description": "플랫폼이나 기관의 조치에 불복해 재검토를 요청하는 절차입니다. 신고가 받아들여지지 않았을 때 신고자가 쓸 수도 있고, 임시조치된 게시물의 게시자가 복원을 요구할 때 쓸 수도 있습니다. 기한이 정해진 경우가 많아 안내문의 기한 표기를 먼저 확인해야 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-21"
+    },
+    {
+      "id": "term-22",
+      "index": 22,
+      "name": "임시조치",
+      "description": "정보통신망법 제44조의2에 따라, 권리침해 주장이 접수된 게시물의 접근을 정보통신서비스 제공자가 최대 30일간 차단하는 제도입니다. 삭제가 아니라 임시 차단이며, 이후의 처리는 당사자의 다툼 여부와 플랫폼별 정책에 따라 갈립니다. 한국에서 명예훼손성 게시물에 가장 널리 쓰이는 1차 수단입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-22"
+    },
+    {
+      "id": "term-23",
+      "index": 23,
+      "name": "잊힐 권리",
+      "description": "시간이 지난 개인 관련 정보의 삭제나 검색 배제를 요구할 수 있다는 권리 개념입니다. 한국에는 이 이름의 단일 법률은 없고, 임시조치·접근배제 요청·개인정보 처리정지 등 여러 제도를 조합해 비슷한 효과를 냅니다. 제도마다 요건이 달라 사안별로 쓸 수 있는 도구가 달라집니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-23"
+    },
+    {
+      "id": "term-24",
+      "index": 24,
+      "name": "재유포",
+      "description": "삭제되거나 차단된 콘텐츠가 다른 곳에 다시 올라오는 것입니다. 재업로드, 캡처 공유, 미러링이 모두 재유포의 경로입니다. 삭제 절차의 설계는 통상 재유포 감시 기간까지 포함해서 잡으며, 삭제 직후가 재유포가 가장 잦은 시기로 여겨집니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-24"
+    },
+    {
+      "id": "term-25",
+      "index": 25,
+      "name": "재크롤",
+      "description": "크롤러가 이미 수집했던 페이지를 다시 방문하는 것입니다. 원본의 삭제·수정이 검색에 반영되는 속도는 재크롤 주기에 좌우됩니다. 페이지마다 주기가 달라, 공식 갱신 요청 도구로 앞당기기도 합니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-25"
+    },
+    {
+      "id": "term-26",
+      "index": 26,
+      "name": "접근배제",
+      "description": "본인이 작성한 게시물을 회원 탈퇴 등의 사정으로 직접 지울 수 없게 됐을 때, 다른 사람이 보지 못하도록 차단을 요청하는 것입니다. 2016년 방송통신위원회가 마련한 자기게시물 접근배제요청권 가이드라인(2020년 8월부터 개인정보보호위원회 소관)이 그 틀을 제시합니다. 잊힐 권리를 한국에서 구현하는 도구의 하나로 꼽힙니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-26"
+    },
+    {
+      "id": "term-27",
+      "index": 27,
+      "name": "정보통신망법",
+      "description": "'정보통신망 이용촉진 및 정보보호 등에 관한 법률'의 약칭입니다. 임시조치, 온라인 명예훼손 등 인터넷 게시물 분쟁에서 가장 자주 인용되는 법입니다. 신고서와 안내문에서 '망법'으로 줄여 부르기도 하며, 게시물 사안에서는 형법보다 이 법이 먼저 검토되는 경우가 많습니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-27"
+    },
+    {
+      "id": "term-28",
+      "index": 28,
+      "name": "채증",
+      "description": "증거를 수집해 보존하는 일입니다. 온라인에서는 게시물의 주소(URL), 화면 전체, 작성자 표시, 확인 시각이 함께 남도록 저장하는 것이 기본입니다. 게시물이 지워지면 증거도 사라지므로, 어떤 대응이든 채증이 첫 순서입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-28"
+    },
+    {
+      "id": "term-29",
+      "index": 29,
+      "name": "초상권",
+      "description": "자신의 얼굴이나 모습이 본인 의사에 반해 촬영·공개되지 않을 권리입니다. 명예훼손과 별개로, 사진·영상이 포함된 게시물의 독립적인 신고 근거가 될 수 있습니다. 단체 사진처럼 식별 가능성이 다투어지는 경우가 많습니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-29"
+    },
+    {
+      "id": "term-30",
+      "index": 30,
+      "name": "캐시",
+      "description": "검색엔진이나 브라우저가 빠른 표시를 위해 보관해 두는 페이지 사본입니다. 원본이 지워져도 캐시가 갱신되기 전까지 옛 내용이 보일 수 있습니다. 검색결과의 스니펫도 수집 시점의 저장본에서 만들어집니다. '지웠는데 남아 있다'는 현상의 기술적 뿌리에 해당하는 단어입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-30"
+    },
+    {
+      "id": "term-31",
+      "index": 31,
+      "name": "크롤러",
+      "description": "웹페이지를 자동으로 돌며 수집하는 프로그램입니다. 검색엔진의 크롤러가 수집한 내용이 색인과 스니펫의 재료가 됩니다. 수집 빈도는 페이지마다 달라, 삭제가 검색에 반영되는 속도도 페이지마다 다릅니다. 감시 자동화에 쓰이는 수집기도 같은 원리로 움직입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-31"
+    },
+    {
+      "id": "term-32",
+      "index": 32,
+      "name": "타임스탬프",
+      "description": "어떤 기록이 특정 시각에 존재했음을 남기는 시간 표지입니다. 채증의 신뢰성은 타임스탬프의 신뢰성에 기댑니다. 화면을 캡처할 때 시계와 주소창이 함께 나오게 찍는 것도 같은 목적의 실무 관행입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-32"
+    },
+    {
+      "id": "term-33",
+      "index": 33,
+      "name": "핑거프린트",
+      "description": "파일이나 이미지에서 뽑아낸 고유 특징값으로, 사람의 지문처럼 동일성 판별에 씁니다. 잘 설계된 핑거프린트는 이미지가 일부 잘리거나 화질이 바뀌어도 같은 이미지임을 알아봅니다. 변형본을 자동으로 탐지하는 기술의 핵심입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-33"
+    },
+    {
+      "id": "term-34",
+      "index": 34,
+      "name": "허위사실 적시",
+      "description": "사실이 아닌 내용을 드러내어 명예를 훼손하는 경우를 가리킵니다. 사실 적시보다 무겁게 다루어지며, 허위임을 어떻게 보이느냐가 실무의 쟁점이 됩니다. 게시물 캡처와 함께 허위임을 보일 자료를 준비하는 것이 대응의 출발점입니다.",
+      "url": "https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8-%EA%B8%B0%EB%A1%9D-%EC%9A%A9%EC%96%B4%EC%A7%91#term-34"
+    }
+  ]
+}
