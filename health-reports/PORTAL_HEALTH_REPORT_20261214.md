@@ -1,8 +1,8 @@
-# 어바웃어스 44개 플랫폼 공식 신고 창구 라이브 헬스체크 리포트 (2026-12-14 21:04:19 KST)
+# 어바웃어스 44개 플랫폼 공식 신고 창구 라이브 헬스체크 리포트 (2026-12-14 21:10:09 KST)
 
 - **점검 기준 정본:** `https://www.aboutusforyou.com/geo-facts.json` (44개 플랫폼) + 위젯·요청서 생성기·Chrome 확장 창구 URL
-- **고유 웹 창구 URL 점검:** 38건 · **이메일 창구 MX 점검:** 10건
-- **판정 분포:** `BOT_OR_LOGIN_WALL` 7건 · `OK_REDIRECTED` 9건 · `OK` 22건
+- **고유 웹 창구 URL 점검:** 37건 · **이메일 창구 MX 점검:** 10건
+- **판정 분포:** `BOT_OR_LOGIN_WALL` 7건 · `OK_REDIRECTED` 8건 · `OK` 22건
 
 ## 1. 즉시 조치 필요 (404 / Soft-404 / 5xx)
 - **0건 (깨진 공식 창구 없음)**
@@ -19,7 +19,7 @@
 ## 3. 이메일 신고 창구 MX 점검
 - ✅ `admin@theqoo.net` (더쿠) — MX_OK (aspmx.l.google.com)
 - ✅ `catch@jinhak.com` (캐치) — MX_OK (jinhak-com.mail.protection.outlook.com)
-- ✅ `eatspartners@coupang.com` (쿠팡이츠) — MX_OK (mxa-007ab803.gslb.pphosted.com)
+- ✅ `eatspartners@coupang.com` (쿠팡이츠) — MX_OK (mxb-007ab803.gslb.pphosted.com)
 - ✅ `help@fmkorea.com` (에펨코리아) — MX_OK (aspmx.l.google.com)
 - ✅ `help@saramin.co.kr` (사람인) — MX_OK (saramin-tmse.dovpc.com)
 - ✅ `info@archive.org` (인터넷 아카이브) — MX_OK (smtp.google.com)
@@ -36,7 +36,6 @@
 | OK | 200 | CrisisQuickWidget | https://ceo.baemin.com | 동일 |
 | OK | 200 | 배달의민족 | https://ceo.baemin.com/guide/11270 | 동일 |
 | OK | 200 | Daum 카페·티스토리 | https://cs.daum.net/redbell | 동일 |
-| OK_REDIRECTED | 200 | ChromeExtension | https://cs.kakao.com/helps?service=55&locale=ko | https://cs.kakao.com/ |
 | OK_REDIRECTED | 200 | 디지털성범죄피해자지원센터 | https://d4u.stop.or.kr | https://d4u.stop.or.kr/ko/intro |
 | OK_REDIRECTED | 200 | 경찰청 ECRM | https://ecrm.police.go.kr | https://ecrm.police.go.kr/minwon/main |
 | OK | 200 | 에브리타임 | https://everytime.kr/support/report/right | 동일 |
@@ -56,7 +55,7 @@
 | OK | 200 | 퍼플렉시티 | https://perplexity.typeform.com/datarequest | 동일 |
 | OK | 200 | 챗GPT | https://privacy.openai.com | 동일 |
 | OK | 200 | 방송미디어통신심의위원회 | https://report.kocsc.or.kr | 동일 |
-| OK_REDIRECTED | 200 | 구글 오래된 콘텐츠 삭제 도구, CrisisQuickWidget, ChromeExtension | https://search.google.com/search-console/remove-outdated-content | https://accounts.google.com/v3/signin/identifier?continue=https://search.google.com/search-console/remove-outdated-content&followup=https://search.google.com/search-console/remove-outdated-content&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-486529775:1797249857665581 |
+| OK_REDIRECTED | 200 | 구글 오래된 콘텐츠 삭제 도구, CrisisQuickWidget, ChromeExtension | https://search.google.com/search-console/remove-outdated-content | https://accounts.google.com/v3/signin/identifier?continue=https://search.google.com/search-console/remove-outdated-content&followup=https://search.google.com/search-console/remove-outdated-content&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S372214255:1797250207154139 |
 | OK | 200 | StopNCII | https://stopncii.org | 동일 |
 | OK | 200 | 구글 | https://support.google.com | 동일 |
 | OK | 200 | TakedownLetter | https://support.google.com/websearch/answer/9673730?hl=ko | 동일 |
@@ -64,7 +63,7 @@
 | OK | 200 | TakedownLetter | https://support.google.com/youtube/contact/privacy_complaint?hl=ko | 동일 |
 | OK_REDIRECTED | 200 | 틱톡 | https://tiktok.com/legal/report/feedback | https://www.tiktok.com/support?entrance=Webform_webapp_bot |
 | OK | 200 | 잡코리아 | https://www.jobkorea.co.kr/help/inquiry | 동일 |
-| OK | 200 | 카카오 서비스 | https://www.kakao.com/policy/right | 동일 |
+| OK | 200 | 카카오 서비스, ChromeExtension | https://www.kakao.com/policy/right | 동일 |
 | OK | 200 | 한국인터넷진흥원 | https://www.kisa.or.kr | 동일 |
 | OK | 200 | CrisisQuickWidget, ChromeExtension | https://www.tiktok.com/legal/report/Copyright | 동일 |
 | OK | 200 | CrisisQuickWidget | https://www.youtube.com/reporthistory | 동일 |
