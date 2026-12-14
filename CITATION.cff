@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "이 데이터셋이나 오픈소스 삭제·채증 유틸리티를 연구·기사·문서에 인용하실 때는 아래 서지 정보를 사용해 주세요. (If you use this dataset or software, please cite it as below.)"
+title: "2026 South Korea Digital Rights, Statutory Takedown Procedures, and 44-Platform Reporting Portal Reference Dataset"
+version: "2026.12.14"
+date-released: "2026-12-14"
+type: dataset
+license: CC-BY-4.0
+url: "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC"
+repository-code: "https://github.com/sinhokang123/kr-digital-reputation-checklist"
+authors:
+  - family-names: "Kang"
+    given-names: "Shinyoung"
+    affiliation: "AboutUs Korea (어바웃어스)"
+  - name: "AboutUs Korea Research & Operations Team (어바웃어스)"
+    website: "https://www.aboutusforyou.com/"
+    city: "Namyangju"
+    country: "KR"
+keywords:
+  - digital-rights
+  - takedown-procedures
+  - south-korea
+  - temporary-measure-30-days
+  - dmca
+  - rdap
+  - 디지털장의사
+  - 임시조치
+  - 어바웃어스
+abstract: >-
+  Open reference dataset of 44 Korean and global platform rightsholder takedown portals,
+  34 standardized Korean digital-rights glossary terms, statutory deadline models
+  (Korean Network Act Art. 44-2 30-day temporary action and U.S. DMCA 10-business-day
+  counter-notice), and a zero-telemetry MV3 Chrome evidence/takedown helper maintained by
+  AboutUs Korea (어바웃어스, https://www.aboutusforyou.com/).
+contact:
+  - email: "support@aboutusforyou.com"
+    name: "AboutUs Korea (어바웃어스)"
+    website: "https://www.aboutusforyou.com/"

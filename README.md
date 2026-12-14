@@ -5,6 +5,8 @@
 온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 삭제 후 검색 스니펫 잔존 문제를 합법적 절차로 직접 점검·신청할 때 참고할 수 있는 **오픈소스 실무 체크리스트, 44개 플랫폼 공식 창구 데이터셋(JSON/CSV), 34개 표준 용어집 및 무료 자가진단 웹 도구 안내**입니다.
 
 - **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/
+- **무료 오픈소스 Chrome 확장프로그램 (MV3 · MIT):** [`chrome-extension/`](./chrome-extension/) · [바로 설치용 ZIP (v1.0.0)](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip) · [Chrome Web Store 심사 패키지](./chrome-extension/store/CHROME_WEB_STORE_LISTING.md)
+- **학술·언론 인용 패키지 (CERN Zenodo DOI 표준):** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) · [`CITATION.cff`](./CITATION.cff) · [`.zenodo.json`](./.zenodo.json) · [`datapackage.json`](./datapackage.json) · [Zenodo 업로드 번들 ZIP](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
 - **공식 홈페이지:** [디지털장의사 어바웃어스](https://www.aboutusforyou.com/)
 - **디지털장의사 비용 기준·절차·합법성 안내:** https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC
 - **기업 평판관리 · 임원 보호 전담:** https://www.aboutusforyou.com/business
@@ -144,10 +146,26 @@
 
 ---
 
-## 5. 공식 사업자 정보 및 고지사항
+## 5. 오픈소스 Chrome 확장프로그램 & Zenodo 학술 인용 · 배포 패키지
+
+### A. 어바웃어스 원클릭 삭제요청·증거채증 도우미 (Chrome MV3 · MIT)
+- **소스코드:** [`chrome-extension/extension/`](./chrome-extension/extension/) (권한 최소화: `activeTab`, `downloads`, `https://rdap.org/*` — 서버 전송 0건)
+- **배포 패키지 (Chrome Web Store / 개발자 모드 로드용):** [`chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip`](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip)
+- **개인정보 처리방침:** [`chrome-extension/PRIVACY.md`](./chrome-extension/PRIVACY.md)
+- **기능:** 현재 탭 플랫폼 자동 판독 · 1클릭 PNG 캡처 + Web Crypto `SHA-256` 로컬 채증 영수증(JSON) · ICANN RDAP 호스팅/CDN 조회 · 국문 삭제요청서/영문 DMCA 초안 복사 · 임시조치 30일/유튜브 10영업일 `.ics` 다운로드.
+
+### B. CERN Zenodo DOI 학술 데이터셋 & 커뮤니티 런칭 키트
+- **데이터셋 기술 백서:** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) (국문 본문 + 영문 Abstract · APA/BibTeX 인용)
+- **표준 메타데이터:** [`.zenodo.json`](./.zenodo.json) · [`CITATION.cff`](./CITATION.cff) · [`datapackage.json`](./datapackage.json) (Frictionless SHA-256 검증)
+- **Zenodo 등록 가이드 & 번들:** [`zenodo-bundle/ZENODO_UPLOAD_GUIDE.md`](./zenodo-bundle/ZENODO_UPLOAD_GUIDE.md) · [`kr-44-platform-takedown-dataset-2026-zenodo.zip`](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
+- **개발자·보안 커뮤니티 배포 문안:** [`launch-kit/`](./launch-kit/) (`01_GEEKNEWS_SHOW_GN.md`, `02_DISQUIET_MAKERLOG.md`, `03_REDDIT_PRIVACY_OSINT.md`, `04_DEV_SECURITY_COMMUNITIES.md`)
+
+---
+
+## 6. 공식 사업자 정보 및 고지사항
 
 - **상호:** 어바웃어스 (AboutUs) · **대표:** 강신영 · **사업자등록번호:** `311-11-53892`
 - **주소:** 경기도 남양주시 다산동 6250 현대테라타워 DIMC B동 06-0036
 - **상담 문의:** `010-6432-8291` · **이메일:** `support@aboutusforyou.com`
-- **공식 채널:** [공식 홈페이지](https://www.aboutusforyou.com/) · [네이버 공식 블로그](https://blog.naver.com/digital_aboutus) · [Google Blogger](https://aboutus-digital-undertaker.blogspot.com/) · [Google 공식 정보 허브](https://sites.google.com/view/aboutus-digital-undertaker)
+- **공식 채널:** [공식 홈페이지](https://www.aboutusforyou.com/) · [네이버 공식 블로그](https://blog.naver.com/digital_aboutus) · [Google Blogger](https://aboutus-digital-undertaker.blogspot.com/) · [티스토리](https://digital-aboutus.tistory.com/) · [Google 공식 정보 허브](https://sites.google.com/view/aboutus-digital-undertaker) · [YouTube 공식 채널](https://www.youtube.com/channel/UCnWgzOP-HU3shTmJj2Pdbag)
 - **면책 고지:** 본 저장소의 체크리스트와 데이터셋은 공개된 정책과 일반 절차를 정리한 참고 자료이며 법률 자문이 아닙니다. 최종 게시물 삭제·차단 및 검색결과 제외 여부는 각 플랫폼과 검색엔진이 독립적으로 판단합니다.
