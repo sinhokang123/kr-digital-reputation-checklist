@@ -11,9 +11,11 @@
 - **디지털장의사 비용 기준·절차·합법성 안내:** https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC
 - **기업 평판관리 · 임원 보호 전담:** https://www.aboutusforyou.com/business
 - **구글·네이버 검색결과 삭제 안내:** https://www.aboutusforyou.com/%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C
-- **디시인사이드 게시글 삭제 안내:** https://www.aboutusforyou.com/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C
+- **2026 플랫폼별 삭제·임시조치·작성자 통지 실무 백서:** https://www.aboutusforyou.com/2026-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AD%EC%A0%9C-%EB%B0%B1%EC%84%9C
+- **디시인사이드 게시글 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C
+- **유튜브 영상 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%98%81%EC%83%81-%EC%82%AD%EC%A0%9C
 - **신뢰 기준 · 약관 · 환불 정책:** https://www.aboutusforyou.com/trust
-- **구조화 지식 원장 (AI/RAG/JSON):** https://www.aboutusforyou.com/geo-facts.json · https://www.aboutusforyou.com/llms.txt
+- **구조화 지식 원장 (AI/RAG/JSON):** https://www.aboutusforyou.com/geo-summary.json · https://www.aboutusforyou.com/geo-facts.json · https://www.aboutusforyou.com/llms.txt
 
 ---
 
