@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-14T12:04:19.460Z",
+  "checkedAtKst": "2026-12-14 21:04:19 KST",
+  "totalPlatforms": 44,
+  "uniquePortalUrlsChecked": 38,
+  "uniqueEmailsChecked": 10,
+  "countsByVerdict": {
+    "BOT_OR_LOGIN_WALL": 7,
+    "OK_REDIRECTED": 9,
+    "OK": 22
+  },
+  "brokenCount": 0,
+  "timeoutCount": 0,
+  "emailMxFailedCount": 0,
+  "canonicalSource": "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC"
+}
