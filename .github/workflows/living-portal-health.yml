@@ -1,0 +1,46 @@
+name: Living 44-Portal Health & Production Watchdog
+
+on:
+  schedule:
+    # 매주 월·목 04:00 KST (일·수 19:00 UTC) 클라우드 자동 실행
+    - cron: "0 19 * * 0,3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  living-reference-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run 44-Platform Live Portal Health Check
+        run: node scripts/cloud-portal-check.mjs
+      - name: Verify AboutUs KR Core Production URLs
+        run: |
+          for u in \
+            "https://www.aboutusforyou.com/" \
+            "https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC" \
+            "https://www.aboutusforyou.com/%EB%AC%B4%EB%A3%8C-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC" \
+            "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C%EC%9A%94%EC%B2%AD%EC%84%9C-%EC%83%9D%EC%84%B1%EA%B8%B0" \
+            "https://www.aboutusforyou.com/url-%EC%82%AD%EC%A0%9C-%EC%A7%84%EB%8B%A8%EA%B8%B0" \
+            "https://www.aboutusforyou.com/%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98-30%EC%9D%BC-%EA%B3%84%EC%82%B0%EA%B8%B0" \
+            "https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%82%AC%EA%B8%B0-%EA%B0%90%EB%B3%84%EA%B8%B0" \
+            "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC" \
+            "https://www.aboutusforyou.com/2026-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AD%EC%A0%9C-%EB%B0%B1%EC%84%9C"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$u")
+            echo "$code $u"
+            test "$code" -eq 200
+          done
+      - name: Commit & Auto-Publish Living Reference Updates
+        run: |
+          git config user.name "AboutUs Living Reference Bot"
+          git config user.email "support@aboutusforyou.com"
+          git add health-reports/ sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(auto): update 44-portal living health report ($(date -u +%Y-%m-%d))"
+            git push
+          fi

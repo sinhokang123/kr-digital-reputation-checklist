@@ -37,6 +37,22 @@
     <p class="meta">OPEN-SOURCE DATASET · CC BY 4.0 · UPDATED 2026-12-14 · PUBLISHED BY <a href="https://www.aboutusforyou.com/">디지털장의사 어바웃어스 (AboutUs)</a></p>
     <h1>한국 온라인 게시물·검색결과 삭제 체크리스트 &amp; 44개 플랫폼 공식 신고 창구 데이터셋 (2026)</h1>
     <p>온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 원문 삭제 후 구글·네이버 검색 스니펫 잔존 문제를 합법적 공식 절차로 직접 점검·신청할 수 있도록 공개한 오픈소스 데이터셋과 무료 실전 도구 안내입니다.</p>
+    <div class="card" id="living-health-banner" style="margin:18px 0 24px;border-color:#2c4d3e;background:#101d19;">
+      <strong style="color:#6ee7b7;display:block;margin-bottom:4px;">● LIVE 44개 공식 신고 창구 실시간 헬스체크 (자동 순찰)</strong>
+      <span id="living-health-text" style="color:#d4dce8;">최근 전수 점검: 2026-12-14 21:10 KST · 44개 플랫폼(웹 37창구 + 이메일 MX 10건) · 404/폐쇄 0건 · MX 오류 0건</span>
+      <div style="margin-top:8px;font-size:0.86rem;">
+        <a href="https://sinhokang123.github.io/kr-digital-reputation-checklist/health-reports/latest.json">기계 판독 JSON (latest.json)</a> ·
+        <a href="https://github.com/sinhokang123/kr-digital-reputation-checklist/blob/main/health-reports/README.md">누적 변동 리포트 보기</a> ·
+        <a href="https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC">어바웃어스 44개 창구 정본 →</a>
+      </div>
+    </div>
+    <script>
+      fetch('./health-reports/latest.json').then(function(r){return r.ok?r.json():null;}).then(function(d){
+        if(!d) return;
+        var el=document.getElementById('living-health-text');
+        if(el) el.textContent='최근 전수 점검: '+d.checkedAtKst+' · '+d.totalPlatforms+'개 플랫폼(웹 '+d.uniquePortalUrlsChecked+'창구 + 이메일 MX '+d.uniqueEmailsChecked+'건) · 404/폐쇄 '+d.brokenCount+'건 · MX 오류 '+d.emailMxFailedCount+'건';
+      }).catch(function(){});
+    </script>
 
     <h2>1. 로그인 없는 무료 자가진단·실전 삭제 도구 6종</h2>
     <section class="nav-grid" aria-label="무료 실전 삭제 도구 6종">
