@@ -1,6 +1,6 @@
 # 한국 온라인 게시물·검색결과 삭제 체크리스트 & 44개 플랫폼 공식 신고 창구 오픈 데이터셋 (2026)
 
-**Published by [디지털장의사 어바웃어스 (AboutUs)](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-14** · License: **CC BY 4.0**
+**Published by [디지털장의사 어바웃어스 (AboutUs)](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-15** · License: **CC BY 4.0**
 
 온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 삭제 후 검색 스니펫 잔존 문제를 합법적 절차로 직접 점검·신청할 때 참고할 수 있는 **오픈소스 실무 체크리스트, 44개 플랫폼 공식 창구 데이터셋(JSON/CSV), 34개 표준 용어집 및 무료 자가진단 웹 도구 안내**입니다.
 
@@ -12,6 +12,9 @@
 - **기업 평판관리 · 임원 보호 전담:** https://www.aboutusforyou.com/business
 - **구글·네이버 검색결과 삭제 안내:** https://www.aboutusforyou.com/%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C
 - **2026 플랫폼별 삭제·임시조치·작성자 통지 실무 백서:** https://www.aboutusforyou.com/2026-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AD%EC%A0%9C-%EB%B0%B1%EC%84%9C
+- **2026 언론·변호사용 삭제 난이도 데이터 보도팩 (SVG 차트 3종·팩트시트):** https://www.aboutusforyou.com/press-data-2026
+- **무인증 공개 OpenAPI 3.1 & 실시간 44개 창구 JSON API:** https://www.aboutusforyou.com/openapi.json · `GET https://www.aboutusforyou.com/api/public/portals`
+- **Google Video Sitemap (실화면 데모 6편):** https://www.aboutusforyou.com/video-sitemap.xml
 - **디시인사이드 게시글 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C
 - **유튜브 영상 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%98%81%EC%83%81-%EC%82%AD%EC%A0%9C
 - **신뢰 기준 · 약관 · 환불 정책:** https://www.aboutusforyou.com/trust
@@ -19,16 +22,33 @@
 
 ---
 
-## 1. 무료 자가진단·실전 삭제 웹 도구 6종 (로그인 없음 · 서버 무저장)
+## 1. 무료 자가진단·실전 삭제 웹 도구 8종 (로그인 없음 · 서버 무저장)
 
 유료 의뢰 전에 피해자 본인이 브라우저에서 바로 사용해 볼 수 있도록 공개한 무료 도구입니다.
 
-- **[무료 삭제 도구 모음](https://www.aboutusforyou.com/%EB%AC%B4%EB%A3%8C-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC)**: 로그인 없이 브라우저에서 바로 쓰는 합법 삭제요청서 생성기, 실시간 URL·해외 서버(RDAP) 진단기, 임시조치 30일 계산기, 사기업체 감별기, 44개 플랫폼 공식 창구 디렉터리를 한곳에 모았습니다.
+- **[무료 삭제 도구 모음](https://www.aboutusforyou.com/%EB%AC%B4%EB%A3%8C-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC)**: 7종 실전 도구 + 외부 블로그·언론용 1줄 `<iframe>` 임베드 위젯 2종(`/embed/retention-calculator`, `/embed/portal-lookup`)을 한곳에 모았습니다.
 - **[합법 삭제요청서 생성기](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C%EC%9A%94%EC%B2%AD%EC%84%9C-%EC%83%9D%EC%84%B1%EA%B8%B0)**: 디시인사이드·네이버·유튜브·구글·잡플래닛·블라인드·언론사·해외 호스팅(영문 DMCA) 기준에 맞춘 제출용 권리침해 삭제·게시중단 요청서를 브라우저에서 즉시 생성하고 복사·인쇄할 수 있습니다.
 - **[실시간 URL 삭제 진단기](https://www.aboutusforyou.com/url-%EC%82%AD%EC%A0%9C-%EC%A7%84%EB%8B%A8%EA%B8%B0)**: 문제 URL을 입력하면 HTTP 응답 상태(노출/404 소멸/로그인 벽), 도메인 등록기관(ICANN RDAP), 실제 호스팅 네트워크, 국내외 플랫폼별 1차 공식 신고 경로를 실시간으로 판독합니다.
 - **[임시조치 30일 계산기](https://www.aboutusforyou.com/%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98-30%EC%9D%BC-%EA%B3%84%EC%82%B0%EA%B8%B0)**: 정보통신망법 제44조의2 임시조치 접수일을 입력하면 30일 만료일, 게시자 복원(재게시) 신청 가능 구간, 구글 오래된 콘텐츠 새로고침 권장 시점을 자동 계산하고 캘린더 일정(.ics)으로 저장합니다.
 - **[디지털장의사 사기 감별기](https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%82%AC%EA%B8%B0-%EA%B0%90%EB%B3%84%EA%B8%B0)**: 상담 중인 업체의 보장 문구·선입금·원본 요구·불법 수단 암시 등 12가지 위험 신호를 점검해 위험도를 판정하고, 사업자·통신판매업·민간자격 공식 조회 링크와 필수 계약 질문 7가지를 제공합니다.
-- **[플랫폼 삭제 창구 디렉터리](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC)**: 국내 포털·커뮤니티·SNS·채용/배달 리뷰·검색엔진·해외 사이트·공공 무료 지원기관의 공식 권리침해 신고 창구와 접수 요건을 카테고리별로 검색하고 바로 요청서 작성으로 연결합니다.
+- **[비용·견적 난이도 자가진단기](https://www.aboutusforyou.com/%EB%B9%84%EC%9A%A9-%EA%B2%AC%EC%A0%81-%EC%A7%84%EB%8B%A8%EA%B8%B0)**: 플랫폼 유형·URL 건수·확산·캐시·반려 이력을 선택해 직접 무료 신청(0원) 가능 여부와 위임 난이도 등급(A~D)·비용 결정 요인을 즉시 진단합니다.
+- **[로컬 SHA-256 증거 채증 패키저](https://www.aboutusforyou.com/%EC%A6%9D%EA%B1%B0-%EC%B1%84%EC%A6%9D-%ED%8C%A8%ED%82%A4%EC%A0%80)**: 서버 업로드 없이 브라우저 로컬 Web Crypto API로 스크린샷·PDF의 실제 SHA-256 해시를 계산해 인쇄/PDF 증거 목록표와 JSON 무결성 영수증을 생성합니다.
+- **[플랫폼 삭제 창구 디렉터리](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC)**: 국내 포털·커뮤니티·SNS·채용/배달 리뷰·검색엔진·해외 사이트·공공 무료 지원기관 44곳의 공식 권리침해 신고 창구와 접수 요건을 통합 검색합니다.
+
+### 무인증 공개 API Quickstart (OpenAPI 3.1 · CORS `*`)
+
+```bash
+# 특정 플랫폼 공식 창구 조회 (예: 블라인드)
+curl -s "https://www.aboutusforyou.com/api/public/portals?q=%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C"
+
+# OpenAPI 3.1 명세
+curl -s "https://www.aboutusforyou.com/openapi.json"
+```
+
+```js
+const res = await fetch("https://www.aboutusforyou.com/api/public/portals?category=커뮤니티");
+const { totalPlatforms, items } = await res.json();
+```
 
 ---
 
