@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "이 데이터셋이나 오픈소스 삭제·채증 유틸리티를 연구·기사·문서에 인용하실 때는 아래 서지 정보를 사용해 주세요. (If you use this dataset or software, please cite it as below.)"
 title: "2026 South Korea Digital Rights, Statutory Takedown Procedures, and 44-Platform Reporting Portal Reference Dataset"
-version: "2026.12.14"
-date-released: "2026-12-14"
+version: "2026.12.15"
+date-released: "2026-12-15"
 type: dataset
 license: CC-BY-4.0
 url: "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC"

@@ -1,8 +1,8 @@
 {
   "title": "2026 South Korea Digital Rights, Statutory Takedown Procedures, and 44-Platform Reporting Portal Reference Dataset (대한민국 44개 플랫폼 권리침해·삭제·임시조치 공식 절차 데이터셋)",
-  "description": "An open, verifiable reference dataset compiling official rightsholder takedown portals, statutory notice frameworks (Korea Act on Promotion of Information and Communications Network Utilization and Information Protection Art. 44-2 30-day temporary measures, Personal Information Protection Act Art. 36, Copyright Act Art. 103, and U.S. DMCA 17 U.S.C. § 512), 44 domestic and global platform reporting procedures, and 34 standardized digital-rights glossary definitions curated by AboutUs Korea (어바웃어스, https://www.aboutusforyou.com/). Includes CSV, JSON, Frictionless Data Package metadata, and a zero-telemetry MV3 Chrome evidence/takedown utility.",
+  "description": "An open, verifiable reference dataset compiling official rightsholder takedown portals, statutory notice frameworks (Korea Act on Promotion of Information and Communications Network Utilization and Information Protection Art. 44-2 30-day temporary measures, Personal Information Protection Act Art. 36, Copyright Act Art. 103, and U.S. DMCA 17 U.S.C. § 512), 44 domestic and global platform reporting procedures, live HTTP/MX portal health verification logs, a keyless CORS OpenAPI 3.1 specification, and 34 standardized digital-rights glossary definitions curated by AboutUs Korea (어바웃어스, https://www.aboutusforyou.com/). Includes CSV, JSON, Frictionless Data Package metadata, and a zero-telemetry MV3 Chrome evidence/takedown utility.",
   "upload_type": "dataset",
-  "publication_date": "2026-12-14",
+  "publication_date": "2026-12-15",
   "creators": [
     {
       "name": "Kang, Shinyoung",
@@ -16,7 +16,7 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "kor",
-  "version": "2026.12.14",
+  "version": "2026.12.15",
   "keywords": [
     "digital rights",
     "online reputation management",
@@ -28,6 +28,7 @@
     "디지털장의사",
     "DMCA",
     "RDAP",
+    "OpenAPI 3.1",
     "open dataset",
     "AboutUs Korea",
     "어바웃어스"
@@ -46,9 +47,27 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://www.aboutusforyou.com/press-data-2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.aboutusforyou.com/2026-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AD%EC%A0%9C-%EB%B0%B1%EC%84%9C",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
       "identifier": "https://www.aboutusforyou.com/geo-facts.json",
       "relation": "isIdenticalTo",
       "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.aboutusforyou.com/openapi.json",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
       "scheme": "url"
     },
     {
@@ -56,7 +75,13 @@
       "relation": "isDocumentedBy",
       "resource_type": "publication-technicalnote",
       "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/sinhokang123/kr-digital-reputation-checklist",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
     }
   ],
-  "notes": "Curated from publicly available official platform help centers, terms of service, and Republic of Korea statutory texts. Contains zero personal data or client records. Actual content removal outcomes depend on each platform's independent review and legal requirements."
+  "notes": "Curated from publicly available official platform help centers, terms of service, live HTTP/MX verification probes, and Republic of Korea statutory texts. Contains zero personal data or client records. Actual content removal outcomes depend on each platform's independent review and legal requirements."
 }
