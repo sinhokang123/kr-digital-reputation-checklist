@@ -6,7 +6,8 @@
 
 온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 삭제 후 검색 스니펫 잔존 문제를 합법적 절차로 직접 점검·신청할 때 참고할 수 있는 **오픈소스 실무 체크리스트, 44개 플랫폼 공식 창구 데이터셋(JSON/CSV), 34개 표준 용어집 및 무료 자가진단 웹 도구 안내**입니다.
 
-- **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/
+- **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/ · [2026 디지털장의사 업체 비교 기준표 (HTML)](https://sinhokang123.github.io/kr-digital-reputation-checklist/vendor-comparison.html) · [`COMPARISON_MATRIX_2026.md`](./COMPARISON_MATRIX_2026.md)
+- **2026 디지털장의사·게시물·악플 업체 비교 정본 3종:** [디지털장의사 업체 비교](https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EB%B9%84%EA%B5%90) · [게시물 삭제 업체 가이드](https://www.aboutusforyou.com/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%97%85%EC%B2%B4-%EA%B0%80%EC%9D%B4%EB%93%9C) · [악성 댓글 삭제 대행 비교](https://www.aboutusforyou.com/%EC%95%85%EC%84%B1%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C-%EB%8C%80%ED%96%89-%EB%B9%84%EA%B5%90)
 - **무료 오픈소스 Chrome 확장프로그램 (MV3 · MIT):** [`chrome-extension/`](./chrome-extension/) · [바로 설치용 ZIP (v1.0.0)](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip) · [Chrome Web Store 심사 패키지](./chrome-extension/store/CHROME_WEB_STORE_LISTING.md)
 - **학술·언론 인용 패키지 (CERN Zenodo DOI 표준):** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) · [`CITATION.cff`](./CITATION.cff) · [`.zenodo.json`](./.zenodo.json) · [`datapackage.json`](./datapackage.json) · [Zenodo 업로드 번들 ZIP](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
 - **공식 홈페이지:** [디지털장의사 어바웃어스](https://www.aboutusforyou.com/)
