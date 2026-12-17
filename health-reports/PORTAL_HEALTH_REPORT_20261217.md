@@ -1,8 +1,8 @@
-# 어바웃어스 44개 플랫폼 공식 신고 창구 라이브 헬스체크 리포트 (2026-12-17 04:30:25 KST)
+# 어바웃어스 44개 플랫폼 공식 신고 창구 라이브 헬스체크 리포트 (2026-12-17 16:30:39 KST)
 
 - **점검 기준 정본:** `https://www.aboutusforyou.com/geo-facts.json` (44개 플랫폼) + 위젯·요청서 생성기·Chrome 확장 창구 URL
 - **고유 웹 창구 URL 점검:** 40건 · **이메일 창구 MX 점검:** 10건
-- **판정 분포:** `BOT_OR_LOGIN_WALL` 8건 · `OK_REDIRECTED` 8건 · `OK` 24건
+- **판정 분포:** `BOT_OR_LOGIN_WALL` 12건 · `OK_REDIRECTED` 8건 · `OK` 20건
 
 ## 1. 즉시 조치 필요 (404 / Soft-404 / 5xx)
 - **0건 (깨진 공식 창구 없음)**
@@ -15,12 +15,16 @@
 - ℹ️ **BOT/LOGIN WALL (HTTP 403)** · `https://help.x.com/ko/forms/safety-and-sensitive-content` · 플랫폼: CrisisQuickWidget
 - ℹ️ **BOT/LOGIN WALL (HTTP 403)** · `https://help.x.com/ko/forms/safety-and-sensitive-content/private-information` · 플랫폼: CrisisQuickWidget, ChromeExtension
 - ℹ️ **BOT/LOGIN WALL (HTTP 403)** · `https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90` · 플랫폼: CrisisQuickWidget, ChromeExtension
+- ℹ️ **BOT/LOGIN WALL (HTTP 429)** · `https://support.google.com` · 플랫폼: 구글
+- ℹ️ **BOT/LOGIN WALL (HTTP 429)** · `https://support.google.com/websearch/answer/9673730?hl=ko` · 플랫폼: TakedownLetter
+- ℹ️ **BOT/LOGIN WALL (HTTP 429)** · `https://support.google.com/youtube/answer/7671399?hl=ko` · 플랫폼: CrisisQuickWidget, ChromeExtension
+- ℹ️ **BOT/LOGIN WALL (HTTP 429)** · `https://support.google.com/youtube/contact/privacy_complaint?hl=ko` · 플랫폼: TakedownLetter
 - ℹ️ **BOT/LOGIN WALL (HTTP 403)** · `https://www.jobplanet.co.kr` · 플랫폼: CrisisQuickWidget
 
 ## 3. 이메일 신고 창구 MX 점검
 - ✅ `admin@theqoo.net` (더쿠) — MX_OK (aspmx.l.google.com)
 - ✅ `catch@jinhak.com` (캐치) — MX_OK (jinhak-com.mail.protection.outlook.com)
-- ✅ `eatspartners@coupang.com` (쿠팡이츠) — MX_OK (mxb-007ab803.gslb.pphosted.com)
+- ✅ `eatspartners@coupang.com` (쿠팡이츠) — MX_OK (mxa-007ab803.gslb.pphosted.com)
 - ✅ `help@fmkorea.com` (에펨코리아) — MX_OK (aspmx.l.google.com)
 - ✅ `help@saramin.co.kr` (사람인) — MX_OK (saramin-tmse.dovpc.com)
 - ✅ `info@archive.org` (인터넷 아카이브) — MX_OK (smtp.google.com)
@@ -56,12 +60,12 @@
 | OK | 200 | 퍼플렉시티 | https://perplexity.typeform.com/datarequest | 동일 |
 | OK | 200 | 챗GPT | https://privacy.openai.com | 동일 |
 | OK | 200 | 방송미디어통신심의위원회 | https://report.kocsc.or.kr | 동일 |
-| OK_REDIRECTED | 200 | 구글 오래된 콘텐츠 삭제 도구, CrisisQuickWidget, ChromeExtension | https://search.google.com/search-console/remove-outdated-content | https://accounts.google.com/v3/signin/identifier?continue=https://search.google.com/search-console/remove-outdated-content&followup=https://search.google.com/search-console/remove-outdated-content&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S117599561:1797449423359781 |
+| OK_REDIRECTED | 200 | 구글 오래된 콘텐츠 삭제 도구, CrisisQuickWidget, ChromeExtension | https://search.google.com/search-console/remove-outdated-content | https://accounts.google.com/v3/signin/identifier?continue=https://search.google.com/search-console/remove-outdated-content&followup=https://search.google.com/search-console/remove-outdated-content&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1777717485:1797492637544518 |
 | OK | 200 | StopNCII | https://stopncii.org | 동일 |
-| OK | 200 | 구글 | https://support.google.com | 동일 |
-| OK | 200 | TakedownLetter | https://support.google.com/websearch/answer/9673730?hl=ko | 동일 |
-| OK | 200 | CrisisQuickWidget, ChromeExtension | https://support.google.com/youtube/answer/7671399?hl=ko | 동일 |
-| OK | 200 | TakedownLetter | https://support.google.com/youtube/contact/privacy_complaint?hl=ko | 동일 |
+| BOT_OR_LOGIN_WALL | 429 | 구글 | https://support.google.com | https://www.google.com/sorry/index?continue=https://support.google.com/&q=EgR2Ie7jGJ2fjtkGIjA2_gtu5OcJ4ah_oyGMTCjAVwqkzWqYWJKxcjURk8xEHU8w0kFsuBQGyVXhy1FgVx8yAnJSWgFDYNLm29uUz8bUuQE |
+| BOT_OR_LOGIN_WALL | 429 | TakedownLetter | https://support.google.com/websearch/answer/9673730?hl=ko | https://www.google.com/sorry/index?continue=https://support.google.com/websearch/answer/9673730%3Fhl%3Dko&hl=ko&q=EgR2Ie7jGJ2fjtkGIjAGKMUFUpGVYPyxa7eEclHaTdg5Z3X2nzgKm25jy6-S4NefjleNfwXjh2Edk2TwCSwyAnJSWgFDYKHDh_OFpMLeNA |
+| BOT_OR_LOGIN_WALL | 429 | CrisisQuickWidget, ChromeExtension | https://support.google.com/youtube/answer/7671399?hl=ko | https://www.google.com/sorry/index?continue=https://support.google.com/youtube/answer/7671399%3Fhl%3Dko&hl=ko&q=EgR2Ie7jGJ2fjtkGIjA5gPxHDjIT9bYWpVVWYoFzf113VhUdaUMWwKPc0HN0AHTw-raKiji9ZJNlGrEtA2QyAnJSWgFDYPTn7MbZ16XDXw |
+| BOT_OR_LOGIN_WALL | 429 | TakedownLetter | https://support.google.com/youtube/contact/privacy_complaint?hl=ko | https://www.google.com/sorry/index?continue=https://support.google.com/youtube/contact/privacy_complaint%3Fhl%3Dko&hl=ko&q=EgR2Ie7jGJ2fjtkGIjDeAri2zgXtcNswgB4wEc89KynTqgpIoBmPVbMMxoW7y2845b8jteLT4KhZLemUFeEyAnJSWgFDYInr8N7M_erMYg |
 | OK_REDIRECTED | 200 | 틱톡 | https://tiktok.com/legal/report/feedback | https://www.tiktok.com/support?entrance=Webform_webapp_bot |
 | OK | 200 | 잡코리아 | https://www.jobkorea.co.kr/help/inquiry | 동일 |
 | BOT_OR_LOGIN_WALL | 403 | CrisisQuickWidget | https://www.jobplanet.co.kr | 동일 |
