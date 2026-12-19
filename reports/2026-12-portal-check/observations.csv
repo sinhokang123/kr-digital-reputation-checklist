@@ -1,0 +1,281 @@
+﻿checked_at_kst,url_id,label_ko,input_url,final_http_status,source_commit,source_file
+2026-12-16T04:30:16+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U13,네이버 고객센터,https://help.naver.com,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U15,X 고객센터,https://help.x.com/ko,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U19,ICANN 조회,https://lookup.icann.org,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U26,StopNCII,https://stopncii.org,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U27,Google 고객센터,https://support.google.com,429,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,429,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,429,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,429,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T04:30:16+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,38140d32945ce87c38bcfe7859e485bab1da0086,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U13,네이버 고객센터,https://help.naver.com,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U15,X 고객센터,https://help.x.com/ko,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U19,ICANN 조회,https://lookup.icann.org,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U26,StopNCII,https://stopncii.org,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U27,Google 고객센터,https://support.google.com,429,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,429,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,429,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,429,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-16T16:30:25+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,c9c0705ff63b2045b71946299e01de6b9bba7bc0,health-reports/PORTAL_HEALTH_REPORT_20261216.md
+2026-12-17T04:30:25+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U13,네이버 고객센터,https://help.naver.com,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U15,X 고객센터,https://help.x.com/ko,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U19,ICANN 조회,https://lookup.icann.org,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U26,StopNCII,https://stopncii.org,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U27,Google 고객센터,https://support.google.com,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T04:30:25+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,65010406bb8910cbda95ddc6a056d58acc43e3ca,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U13,네이버 고객센터,https://help.naver.com,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U15,X 고객센터,https://help.x.com/ko,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U19,ICANN 조회,https://lookup.icann.org,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U26,StopNCII,https://stopncii.org,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U27,Google 고객센터,https://support.google.com,429,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,429,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,429,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,429,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-17T16:30:39+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,9eb4155f39959fb48e607d29c285ab9605bb0379,health-reports/PORTAL_HEALTH_REPORT_20261217.md
+2026-12-18T04:30:38+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U13,네이버 고객센터,https://help.naver.com,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U15,X 고객센터,https://help.x.com/ko,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U19,ICANN 조회,https://lookup.icann.org,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U26,StopNCII,https://stopncii.org,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U27,Google 고객센터,https://support.google.com,429,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,429,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,429,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,429,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T04:30:38+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,67b564b2e627cad30d7b28162cf045f65bc21efc,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U13,네이버 고객센터,https://help.naver.com,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U15,X 고객센터,https://help.x.com/ko,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U19,ICANN 조회,https://lookup.icann.org,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U26,StopNCII,https://stopncii.org,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U27,Google 고객센터,https://support.google.com,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-18T16:30:37+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,9b91543e6e3680af6fc92de0350744664e88de6e,health-reports/PORTAL_HEALTH_REPORT_20261218.md
+2026-12-19T04:30:37+09:00,U01,Cloudflare 신고,https://abuse.cloudflare.com,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U02,Google 비즈니스 프로필,https://business.google.com,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U03,배민 사장님 서비스,https://ceo.baemin.com,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U04,배민 안내 11270,https://ceo.baemin.com/guide/11270,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U05,Daum 신고센터,https://cs.daum.net/redbell,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U06,디지털성범죄피해자지원센터,https://d4u.stop.or.kr,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U07,경찰청 ECRM,https://ecrm.police.go.kr,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U08,에브리타임 신고,https://everytime.kr/support/report/right,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U09,디시인사이드 신고,https://gall.dcinside.com/singo/,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U10,디시인사이드 신고 게시판,https://gall.dcinside.com/singo/?id=singo,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U11,Instagram 문의 (끝 132),https://help.instagram.com/contact/552695131608132,400,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U12,Instagram 문의 (끝 841),https://help.instagram.com/contact/636276399721841,400,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U13,네이버 고객센터,https://help.naver.com,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U14,네이버 도움말 22778,https://help.naver.com/service/30041/contents/22778?lang=ko,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U15,X 고객센터,https://help.x.com/ko,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U16,X 안전 관련 양식,https://help.x.com/ko/forms/safety-and-sensitive-content,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U17,X 개인정보 신고,https://help.x.com/ko/forms/safety-and-sensitive-content/private-information,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U18,네이트 고객센터,https://helpdesk.nate.com/web/mail/report,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U19,ICANN 조회,https://lookup.icann.org,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U20,Bing 신고,https://microsoft.com/concern/bing,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U21,나무위키 권리침해 도움말,https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4:%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4%20%EB%8F%84%EC%9B%80%EB%A7%90,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U22,Perplexity 데이터 요청,https://perplexity.typeform.com/datarequest,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U23,OpenAI 개인정보 포털,https://privacy.openai.com,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U24,방송통신 심의 신고,https://report.kocsc.or.kr,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U25,Google 오래된 콘텐츠,https://search.google.com/search-console/remove-outdated-content,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U26,StopNCII,https://stopncii.org,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U27,Google 고객센터,https://support.google.com,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U28,Google 검색 도움말,https://support.google.com/websearch/answer/9673730?hl=ko,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U29,YouTube 도움말,https://support.google.com/youtube/answer/7671399?hl=ko,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U30,YouTube 개인정보 신고,https://support.google.com/youtube/contact/privacy_complaint?hl=ko,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U31,TikTok 의견 보내기,https://tiktok.com/legal/report/feedback,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U32,잡코리아 문의,https://www.jobkorea.co.kr/help/inquiry,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U33,잡플래닛,https://www.jobplanet.co.kr,403,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U34,카카오 권리 안내,https://www.kakao.com/policy/right,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U35,한국인터넷진흥원,https://www.kisa.or.kr,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U36,언론중재위원회,https://www.pac.or.kr,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U37,블라인드 신고 안내,https://www.teamblind.com/kr/report-guide,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U38,TikTok 저작권,https://www.tiktok.com/legal/report/Copyright,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U39,YouTube 신고 기록 (www),https://www.youtube.com/reporthistory,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
+2026-12-19T04:30:37+09:00,U40,YouTube 신고 기록,https://youtube.com/reporthistory,200,963e9f56e11ef6fec735675f75dfaa28c9907414,health-reports/PORTAL_HEALTH_REPORT_20261219.md
