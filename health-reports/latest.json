@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-18T19:30:37.117Z",
-  "checkedAtKst": "2026-12-19 04:30:37 KST",
+  "checkedAt": "2026-12-19T07:30:27.778Z",
+  "checkedAtKst": "2026-12-19 16:30:27 KST",
   "totalPlatforms": 44,
   "uniquePortalUrlsChecked": 40,
   "uniqueEmailsChecked": 10,
   "countsByVerdict": {
-    "BOT_OR_LOGIN_WALL": 8,
+    "BOT_OR_LOGIN_WALL": 12,
     "OK_REDIRECTED": 8,
-    "OK": 24
+    "OK": 20
   },
   "brokenCount": 0,
   "timeoutCount": 0,
