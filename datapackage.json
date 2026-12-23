@@ -36,8 +36,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "44 Korean and global platform official rightsholder takedown/reporting portals (CSV)",
-      "bytes": 21953,
-      "hash": "sha256:d9f5c72671a03785c29bfc9bc554a844940f599a6aec79b716b7e3612d8234f7",
+      "bytes": 22114,
+      "hash": "sha256:36442bd431b5f99114aef2cf7450dcf5142c72b6c77f0ebc593cf4b9feb98825",
       "encoding": "utf-8"
     },
     {
@@ -46,8 +46,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "44 Korean and global platform official rightsholder takedown/reporting portals (JSON)",
-      "bytes": 28808,
-      "hash": "sha256:485a6d30bfb87682a6dd415c72c2522b2a9fd6100f37efcff4fdccca0602d2a9",
+      "bytes": 28969,
+      "hash": "sha256:4c2f2a594628169fc3b86e3db528ac2b24796b7787fcd53aee79a47d5a37dd08",
       "encoding": "utf-8"
     },
     {
@@ -56,8 +56,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "34 standardized Korean digital-rights and takedown legal/technical glossary definitions",
-      "bytes": 20371,
-      "hash": "sha256:c35880d076df8f2cf48379da915813fa8561af97454d523000cc8b32585e174a",
+      "bytes": 20515,
+      "hash": "sha256:017253796292c5188ad9c2cf9d90705e4359e4a5d2cc6fbf43b06d3492f0b43c",
       "encoding": "utf-8"
     },
     {
