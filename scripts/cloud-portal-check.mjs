@@ -7,7 +7,8 @@ import fs from "node:fs";
 import path from "node:path";
 import dns from "node:dns/promises";
 
-const UA = "Mozilla/5.0 (compatible; AboutUsLivingRefBot/1.0; +https://www.aboutusforyou.com/삭제-창구-디렉터리)";
+// 요청 머리글에는 한글을 넣을 수 없다. 한글 주소를 그대로 두면 fetch 가 첫 요청에서 멈춘다.
+const UA = "Mozilla/5.0 (compatible; AboutUsLivingRefBot/1.0; +https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC)";
 const ROOT = process.cwd();
 const HEALTH_DIR = path.join(ROOT, "health-reports");
 fs.mkdirSync(HEALTH_DIR, { recursive: true });
@@ -74,7 +75,11 @@ async function main() {
     for (const row of g.rows ?? []) {
       totalPlatforms += 1;
       const { urls, emails } = extractHostsOrUrls(row.portal || "");
-      for (const u of urls) {
+      // 창구 글에 주소를 적지 않은 곳은 공식 주소 칸(officialUrl)에만 있다. 같은 주소는 한 번만 센다.
+      const same = (x, y) => x.replace(/^https?:\/\/(www\.)?|\/$/g, "") === y.replace(/^https?:\/\/(www\.)?|\/$/g, "");
+      const official = row.officialUrl ? [row.officialUrl] : [];
+      for (const raw of [...official, ...urls.filter((u) => !official.some((o) => same(o, u)))]) {
+        const u = [...urlMap.keys()].find((k) => same(k, raw)) ?? raw;
         if (!urlMap.has(u)) urlMap.set(u, new Set());
         urlMap.get(u).add(row.platform);
       }
@@ -148,10 +153,10 @@ async function main() {
     ].join("\n"),
   );
 
-  // Refresh sitemap.xml lastmod
+  // sitemap.xml: 이 점검이 실제로 바꾸는 health-reports 주소의 날짜만 고친다. 내용이 그대로인 페이지의 날짜는 건드리지 않는다.
   const smPath = path.join(ROOT, "sitemap.xml");
   if (fs.existsSync(smPath)) {
-    const sm = fs.readFileSync(smPath, "utf8").replace(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g, `<lastmod>${isoDay}</lastmod>`);
+    const sm = fs.readFileSync(smPath, "utf8").replace(/(<loc>[^<]*\/health-reports\/[^<]*<\/loc>\s*<lastmod>)\d{4}-\d{2}-\d{2}(<\/lastmod>)/g, `$1${isoDay}$2`);
     fs.writeFileSync(smPath, sm);
   }
   console.log(`Cloud portal check complete: ${totalPlatforms} platforms, ${urlResults.length} URLs, ${broken.length} broken, ${mxFailed.length} MX failed.`);

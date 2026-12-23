@@ -13,9 +13,9 @@
   ],
   "contributors": [
     {
-      "title": "Kang, Shinyoung (AboutUs Korea / 어바웃어스)",
+      "title": "Kang, Shinyoung (어바웃어스)",
       "role": "author",
-      "email": "support@aboutusforyou.com",
+      "email": "intake@aboutusagency.com",
       "path": "https://www.aboutusforyou.com/"
     }
   ],
@@ -46,8 +46,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "44 Korean and global platform official rightsholder takedown/reporting portals (JSON)",
-      "bytes": 28969,
-      "hash": "sha256:4c2f2a594628169fc3b86e3db528ac2b24796b7787fcd53aee79a47d5a37dd08",
+      "bytes": 28959,
+      "hash": "sha256:996ff2c87e55d38e5c4aa42db1de654da949d39ecb2105937b5fd38e6ca60d5e",
       "encoding": "utf-8"
     },
     {
@@ -56,8 +56,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "34 standardized Korean digital-rights and takedown legal/technical glossary definitions",
-      "bytes": 20515,
-      "hash": "sha256:017253796292c5188ad9c2cf9d90705e4359e4a5d2cc6fbf43b06d3492f0b43c",
+      "bytes": 20505,
+      "hash": "sha256:e613d6e5eec62896a7798869569f5bcfe83c5e70b9742f6e31df45353596da69",
       "encoding": "utf-8"
     },
     {
@@ -76,8 +76,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "Summary matrix JSON",
-      "bytes": 7260,
-      "hash": "sha256:c2b59f2edce5efd3724b0723c642250f2987dfcc24a5e84ac58be1ed79e689f7",
+      "bytes": 7250,
+      "hash": "sha256:77026967116722b4877f32b3f985ec4e937c37416cc12d973c0613766a4a740d",
       "encoding": "utf-8"
     },
     {
@@ -86,8 +86,8 @@
       "format": "md",
       "mediatype": "text/markdown",
       "description": "Bilingual technical dataset whitepaper and methodology (Korean + English abstract)",
-      "bytes": 9069,
-      "hash": "sha256:0406d2abc900ddc971202a8ba4b8c212ba4e96b8ade399954572f0bd79b05b2e",
+      "bytes": 9477,
+      "hash": "sha256:f1fbf5751a25f65700735d3cace45da2d365b4a9dd47eae65ac110067f07a468",
       "encoding": "utf-8"
     }
   ]

@@ -2,21 +2,21 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25250492.svg)](https://doi.org/10.5281/zenodo.25250492)
 
-**Published by [디지털장의사 어바웃어스 (AboutUs)](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-23** · License: **CC BY 4.0**
+**Published by [디지털장의사 어바웃어스](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-24** · License: **CC BY 4.0**
 
 온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 삭제 후 검색 스니펫 잔존 문제를 합법적 절차로 직접 점검·신청할 때 참고할 수 있는 **오픈소스 실무 체크리스트, 44개 플랫폼 공식 창구 데이터셋(JSON/CSV), 34개 표준 용어집 및 무료 자가진단 웹 도구 안내**입니다.
 
-- **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/ · [2026 디지털장의사 업체 비교 기준표 (HTML)](https://sinhokang123.github.io/kr-digital-reputation-checklist/vendor-comparison.html) · [`COMPARISON_MATRIX_2026.md`](./COMPARISON_MATRIX_2026.md)
+- **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/ · [어바웃어스가 만든 디지털장의사 업체 비교 기준 (HTML)](https://sinhokang123.github.io/kr-digital-reputation-checklist/vendor-comparison.html) · [`COMPARISON_MATRIX_2026.md`](./COMPARISON_MATRIX_2026.md)
 - **2026 디지털장의사·게시물·악플 업체 비교 정본 3종:** [디지털장의사 업체 고르는 법](https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95) · [게시물 삭제 업체 가이드](https://www.aboutusforyou.com/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%97%85%EC%B2%B4-%EA%B0%80%EC%9D%B4%EB%93%9C) · [악성 댓글 삭제 대행 비교](https://www.aboutusforyou.com/%EC%95%85%EC%84%B1%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C-%EB%8C%80%ED%96%89-%EB%B9%84%EA%B5%90)
-- **무료 오픈소스 Chrome 확장프로그램 (MV3 · MIT):** [`chrome-extension/`](./chrome-extension/) · [바로 설치용 ZIP (v1.0.0)](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip) · [Chrome Web Store 심사 패키지](./chrome-extension/store/CHROME_WEB_STORE_LISTING.md)
-- **학술·언론 인용 패키지 (CERN Zenodo DOI 표준):** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) · [`CITATION.cff`](./CITATION.cff) · [`.zenodo.json`](./.zenodo.json) · [`datapackage.json`](./datapackage.json) · [Zenodo 업로드 번들 ZIP](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
+- **무료 오픈소스 브라우저 확장 프로그램 (MV3 · MIT):** [`chrome-extension/`](./chrome-extension/) · [바로 설치용 ZIP (v1.0.3)](./chrome-extension/dist/aboutus-takedown-helper-v1.0.3.zip)
+- **인용 자료:** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) · [`CITATION.cff`](./CITATION.cff) · [`.zenodo.json`](./.zenodo.json) · [`datapackage.json`](./datapackage.json) · [Zenodo 업로드 번들 ZIP](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
 - **공식 홈페이지:** [디지털장의사 어바웃어스](https://www.aboutusforyou.com/)
 - **디지털장의사 비용 기준·절차·합법성 안내:** https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC
 - **기업 평판관리 · 임원 보호 전담:** https://www.aboutusforyou.com/business
 - **구글·네이버 검색결과 삭제 안내:** https://www.aboutusforyou.com/%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C
 - **2026 플랫폼별 삭제·임시조치·작성자 통지 실무 백서:** https://www.aboutusforyou.com/2026-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AD%EC%A0%9C-%EB%B0%B1%EC%84%9C
-- **2026 언론·변호사용 삭제 난이도 데이터 보도팩 (SVG 차트 3종·팩트시트):** https://www.aboutusforyou.com/press-data-2026
-- **무인증 공개 OpenAPI 3.1 & 실시간 44개 창구 JSON API:** https://www.aboutusforyou.com/openapi.json · `GET https://www.aboutusforyou.com/api/public/portals`
+- **게시물 삭제·신고 창구 44곳 데이터 (만든 방법, 고친 기록, 인용 표기):** https://www.aboutusforyou.com/press-data-2026
+- **인증 없이 쓰는 공개 API (OpenAPI 3.1, 창구 44곳 JSON):** https://www.aboutusforyou.com/openapi.json · `GET https://www.aboutusforyou.com/api/public/portals`
 - **Google Video Sitemap (실화면 데모 6편):** https://www.aboutusforyou.com/video-sitemap.xml
 - **디시인사이드 게시글 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C
 - **유튜브 영상 삭제 안내 (전용 위젯 탑재):** https://www.aboutusforyou.com/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%98%81%EC%83%81-%EC%82%AD%EC%A0%9C
@@ -25,11 +25,11 @@
 
 ---
 
-## 1. 무료 자가진단·실전 삭제 웹 도구 8종 (로그인 없음 · 서버 무저장)
+## 1. 로그인 없이 쓰는 무료 웹 도구
 
 유료 의뢰 전에 피해자 본인이 브라우저에서 바로 사용해 볼 수 있도록 공개한 무료 도구입니다.
 
-- **[무료 삭제 도구 모음](https://www.aboutusforyou.com/%EB%AC%B4%EB%A3%8C-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC)**: 7종 실전 도구 + 외부 블로그·언론용 1줄 `<iframe>` 임베드 위젯 2종(`/embed/retention-calculator`, `/embed/portal-lookup`)을 한곳에 모았습니다.
+- **[무료 삭제 도구 모음](https://www.aboutusforyou.com/%EB%AC%B4%EB%A3%8C-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC)**: 아래 도구와 다른 사이트에 끼워 넣는 `<iframe>` 위젯 두 가지(`/embed/retention-calculator`, `/embed/portal-lookup`)를 한곳에 모았습니다.
 - **[합법 삭제요청서 생성기](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C%EC%9A%94%EC%B2%AD%EC%84%9C-%EC%83%9D%EC%84%B1%EA%B8%B0)**: 디시인사이드·네이버·유튜브·구글·잡플래닛·블라인드·언론사·해외 호스팅(영문 DMCA) 기준에 맞춘 제출용 권리침해 삭제·게시중단 요청서를 브라우저에서 즉시 생성하고 복사·인쇄할 수 있습니다.
 - **[실시간 URL 삭제 진단기](https://www.aboutusforyou.com/url-%EC%82%AD%EC%A0%9C-%EC%A7%84%EB%8B%A8%EA%B8%B0)**: 문제 URL을 입력하면 HTTP 응답 상태(노출/404 소멸/로그인 벽), 도메인 등록기관(ICANN RDAP), 실제 호스팅 네트워크, 국내외 플랫폼별 1차 공식 신고 경로를 실시간으로 판독합니다.
 - **[임시조치 30일 계산기](https://www.aboutusforyou.com/%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98-30%EC%9D%BC-%EA%B3%84%EC%82%B0%EA%B8%B0)**: 정보통신망법 제44조의2 임시조치 접수일을 입력하면 30일 만료일, 게시자 복원(재게시) 신청 가능 구간, 구글 오래된 콘텐츠 새로고침 권장 시점을 자동 계산하고 캘린더 일정(.ics)으로 저장합니다.
@@ -60,9 +60,9 @@ const { totalPlatforms, items } = await res.json();
 1. **표면 전수 탐색 (원문·미러·검색 캐시 분리)**
    - 원문 URL 1건만 확인하지 말고, 외부 펌글·아카이브·스크랩 복사본과 구글·네이버 검색 스니펫 및 이미지 썸네일 URL을 별도 목록으로 분리 채증합니다. ([실시간 URL·해외 호스팅 진단기](https://www.aboutusforyou.com/url-%EC%82%AD%EC%A0%9C-%EC%A7%84%EB%8B%A8%EA%B8%B0))
 2. **증거 보존 및 권리 근거 정리**
-   - 삭제 신청 전에 PC 원본 URL, 작성 시각, 본문·댓글 캡처, 개인정보 노출·허위사실·저작권 침해 등 적용 가능한 공개 정책·법적 근거를 문서화합니다. ([합법 삭제요청서·DMCA 생성기](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C%EC%9A%94%EC%B2%AD%EC%84%9C-%EC%83%9D%EC%84%B1%EA%B8%B0))
+   - 삭제 신청 전에 PC 원본 URL, 작성 시각, 본문·댓글 캡처, 개인정보 노출·허위사실·저작권 침해 등 적용 가능한 공개 정책·법적 근거를 문서화합니다. ([합법 삭제요청서 생성기](https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C%EC%9A%94%EC%B2%AD%EC%84%9C-%EC%83%9D%EC%84%B1%EA%B8%B0))
 3. **공식 절차 접수 및 30일 임시조치 일정 관리**
-   - 정보통신망법 제44조의2 임시조치(블라인드), 개인정보 노출 신고, 각 플랫폼의 공식 권리침해·DMCA 접수 절차를 통해 요청합니다. 비공개 계정 침투나 불법 크롤링은 수행하지 않습니다. ([임시조치 30일 계산기](https://www.aboutusforyou.com/%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98-30%EC%9D%BC-%EA%B3%84%EC%82%B0%EA%B8%B0))
+   - 정보통신망법 제44조의2 임시조치(블라인드), 개인정보 노출 신고, 각 플랫폼의 공식 권리침해 접수 절차를 통해 요청합니다. 미국 DMCA 신고는 저작권 침해에만 씁니다. 비공개 계정 침투나 불법 크롤링은 수행하지 않습니다. ([임시조치 30일 계산기](https://www.aboutusforyou.com/%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98-30%EC%9D%BC-%EA%B3%84%EC%82%B0%EA%B8%B0))
 4. **검색엔진 스니펫 갱신 및 재노출 점검**
    - 원문이 `HTTP 404 / 410` 삭제 처리된 후에도 검색 결과에 요약 문구가 남을 수 있으므로, 구글 오래된 콘텐츠 새로고침 및 네이버 검색 반영 확인을 별도로 진행합니다.
 
@@ -72,7 +72,7 @@ const { totalPlatforms, items } = await res.json();
 
 머신 리더블 원본 데이터 파일:
 - **44개 플랫폼 전체 데이터셋:** [`kr-44-platform-portals-2026.json`](./kr-44-platform-portals-2026.json) · [`kr-44-platform-portals-2026.csv`](./kr-44-platform-portals-2026.csv)
-- **34개 표준 용어집:** [`kr-34-digital-rights-glossary-2026.json`](./kr-34-digital-rights-glossary-2026.json)
+- **34개 용어집:** [`kr-34-digital-rights-glossary-2026.json`](./kr-34-digital-rights-glossary-2026.json) (사이트 용어집은 36개)
 - **핵심 8개 플랫폼 요약 (레거시 호환):** [`kr-platform-removal-reference-2026.json`](./kr-platform-removal-reference-2026.json) · [`kr-platform-removal-reference-2026.csv`](./kr-platform-removal-reference-2026.csv)
 - **웹 통합 검색 디렉터리:** https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC
 
@@ -180,26 +180,25 @@ const { totalPlatforms, items } = await res.json();
 
 ---
 
-## 5. 오픈소스 Chrome 확장프로그램 & Zenodo 학술 인용 · 배포 패키지
+## 5. 브라우저 확장 프로그램과 인용 자료
 
-### A. 어바웃어스 원클릭 삭제요청·증거채증 도우미 (Chrome MV3 · MIT)
-- **소스코드:** [`chrome-extension/extension/`](./chrome-extension/extension/) (권한 최소화: `activeTab`, `downloads`, `https://rdap.org/*` — 서버 전송 0건)
-- **배포 패키지 (Chrome Web Store / 개발자 모드 로드용):** [`chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip`](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip)
+### A. 어바웃어스 원클릭 삭제요청·증거채증 도우미 (MV3 · MIT)
+- **소스코드:** [`chrome-extension/extension/`](./chrome-extension/extension/) (권한은 `activeTab`, `downloads`, `https://rdap.org/*` 세 가지. 도메인 조회를 누를 때 도메인 이름만 rdap.org로 보내고, 나머지는 브라우저 안에서 처리)
+- **설치용 ZIP:** [`chrome-extension/dist/aboutus-takedown-helper-v1.0.3.zip`](./chrome-extension/dist/aboutus-takedown-helper-v1.0.3.zip)
 - **개인정보 처리방침:** [`chrome-extension/PRIVACY.md`](./chrome-extension/PRIVACY.md)
-- **기능:** 현재 탭 플랫폼 자동 판독 · 1클릭 PNG 캡처 + Web Crypto `SHA-256` 로컬 채증 영수증(JSON) · ICANN RDAP 호스팅/CDN 조회 · 국문 삭제요청서/영문 DMCA 초안 복사 · 임시조치 30일/유튜브 10영업일 `.ics` 다운로드.
+- **기능:** 현재 탭이 어느 서비스인지 알아보고 공식 접수처 안내(서비스 27곳) · 보이는 화면(PNG)과 `SHA-256` 값을 적은 기록(JSON) 저장 · 도메인 등록기관과 네임서버 조회(RDAP) · 국문 삭제요청서와 영문 신고문 초안 복사(미국 DMCA 문구는 해외 서비스의 저작권 신고에만) · 임시조치 30일, 유튜브 저작권 반론 10영업일, 그 밖의 곳은 7일·30일 뒤 다시 볼 날을 `.ics`로 저장.
 
-### B. CERN Zenodo DOI 학술 데이터셋 & 커뮤니티 런칭 키트
-- **데이터셋 기술 백서:** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) (국문 본문 + 영문 Abstract · APA/BibTeX 인용)
+### B. 데이터셋 문서와 인용 표기
+- **데이터셋 설명 문서:** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) (국문 본문 + 영문 Abstract · APA/BibTeX 인용)
 - **표준 메타데이터:** [`.zenodo.json`](./.zenodo.json) · [`CITATION.cff`](./CITATION.cff) · [`datapackage.json`](./datapackage.json) (Frictionless SHA-256 검증)
-- **Zenodo 등록 가이드 & 번들:** [`zenodo-bundle/ZENODO_UPLOAD_GUIDE.md`](./zenodo-bundle/ZENODO_UPLOAD_GUIDE.md) · [`kr-44-platform-takedown-dataset-2026-zenodo.zip`](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
-- **개발자·보안 커뮤니티 배포 문안:** [`launch-kit/`](./launch-kit/) (`01_GEEKNEWS_SHOW_GN.md`, `02_DISQUIET_MAKERLOG.md`, `03_REDDIT_PRIVACY_OSINT.md`, `04_DEV_SECURITY_COMMUNITIES.md`)
+- **Zenodo에 올린 묶음(2026-12-15판, 그 뒤 고친 내용은 들어 있지 않음):** [`kr-44-platform-takedown-dataset-2026-zenodo.zip`](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
 
 ---
 
 ## 6. 공식 사업자 정보 및 고지사항
 
-- **상호:** 어바웃어스 (AboutUs) · **대표:** 강신영 · **사업자등록번호:** `311-11-53892`
+- **상호:** 어바웃어스 · **대표:** 강신영 · **사업자등록번호:** `311-11-53892`
 - **주소:** 경기도 남양주시 다산동 6250 현대테라타워 DIMC B동 06-0036
-- **상담 문의:** `010-6432-8291` · **이메일:** `support@aboutusforyou.com`
-- **공식 채널:** [공식 홈페이지](https://www.aboutusforyou.com/) · [네이버 공식 블로그](https://blog.naver.com/digital_aboutus) · [Google Blogger](https://aboutus-digital-undertaker.blogspot.com/) · [티스토리](https://digital-aboutus.tistory.com/) · [Google 공식 정보 허브](https://sites.google.com/view/aboutus-digital-undertaker) · [YouTube 공식 채널](https://www.youtube.com/channel/UCnWgzOP-HU3shTmJj2Pdbag)
+- **상담 문의:** `010-6432-8291` · **이메일:** `intake@aboutusagency.com`
+- **공식 채널:** [공식 홈페이지](https://www.aboutusforyou.com/) · [네이버 공식 블로그](https://blog.naver.com/digital_aboutus) · [Google Blogger](https://aboutus-digital-undertaker.blogspot.com/) · [티스토리](https://digital-aboutus.tistory.com/) · [Google 공식 정보 허브](https://sites.google.com/view/aboutus-digital-undertaker) · [YouTube 공식 채널](https://www.youtube.com/@aboutus_kr)
 - **면책 고지:** 본 저장소의 체크리스트와 데이터셋은 공개된 정책과 일반 절차를 정리한 참고 자료이며 법률 자문이 아닙니다. 최종 게시물 삭제·차단 및 검색결과 제외 여부는 각 플랫폼과 검색엔진이 독립적으로 판단합니다.
