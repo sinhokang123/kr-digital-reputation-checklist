@@ -2,12 +2,12 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25250492.svg)](https://doi.org/10.5281/zenodo.25250492)
 
-**Published by [디지털장의사 어바웃어스 (AboutUs)](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-15** · License: **CC BY 4.0**
+**Published by [디지털장의사 어바웃어스 (AboutUs)](https://www.aboutusforyou.com/)** · Last Updated: **2026-12-23** · License: **CC BY 4.0**
 
 온라인 과거 게시물, 비방·허위사실, 개인정보 무단 노출, 삭제 후 검색 스니펫 잔존 문제를 합법적 절차로 직접 점검·신청할 때 참고할 수 있는 **오픈소스 실무 체크리스트, 44개 플랫폼 공식 창구 데이터셋(JSON/CSV), 34개 표준 용어집 및 무료 자가진단 웹 도구 안내**입니다.
 
 - **웹 문서 (GitHub Pages):** https://sinhokang123.github.io/kr-digital-reputation-checklist/ · [2026 디지털장의사 업체 비교 기준표 (HTML)](https://sinhokang123.github.io/kr-digital-reputation-checklist/vendor-comparison.html) · [`COMPARISON_MATRIX_2026.md`](./COMPARISON_MATRIX_2026.md)
-- **2026 디지털장의사·게시물·악플 업체 비교 정본 3종:** [디지털장의사 업체 비교](https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EB%B9%84%EA%B5%90) · [게시물 삭제 업체 가이드](https://www.aboutusforyou.com/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%97%85%EC%B2%B4-%EA%B0%80%EC%9D%B4%EB%93%9C) · [악성 댓글 삭제 대행 비교](https://www.aboutusforyou.com/%EC%95%85%EC%84%B1%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C-%EB%8C%80%ED%96%89-%EB%B9%84%EA%B5%90)
+- **2026 디지털장의사·게시물·악플 업체 비교 정본 3종:** [디지털장의사 업체 고르는 법](https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95) · [게시물 삭제 업체 가이드](https://www.aboutusforyou.com/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%97%85%EC%B2%B4-%EA%B0%80%EC%9D%B4%EB%93%9C) · [악성 댓글 삭제 대행 비교](https://www.aboutusforyou.com/%EC%95%85%EC%84%B1%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C-%EB%8C%80%ED%96%89-%EB%B9%84%EA%B5%90)
 - **무료 오픈소스 Chrome 확장프로그램 (MV3 · MIT):** [`chrome-extension/`](./chrome-extension/) · [바로 설치용 ZIP (v1.0.0)](./chrome-extension/dist/aboutus-takedown-helper-v1.0.0.zip) · [Chrome Web Store 심사 패키지](./chrome-extension/store/CHROME_WEB_STORE_LISTING.md)
 - **학술·언론 인용 패키지 (CERN Zenodo DOI 표준):** [`DATASET_PAPER_2026.md`](./DATASET_PAPER_2026.md) · [`CITATION.cff`](./CITATION.cff) · [`.zenodo.json`](./.zenodo.json) · [`datapackage.json`](./datapackage.json) · [Zenodo 업로드 번들 ZIP](./zenodo-bundle/kr-44-platform-takedown-dataset-2026-zenodo.zip)
 - **공식 홈페이지:** [디지털장의사 어바웃어스](https://www.aboutusforyou.com/)
@@ -91,11 +91,11 @@ const { totalPlatforms, items } = await res.json();
 
 | 플랫폼 | 공식 신고·요청 창구 | 접수 요건·특징 |
 | :--- | :--- | :--- |
-| [네이버](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EA%B2%8C%EC%8B%9C%EC%A4%91%EB%8B%A8-%EC%9A%94%EC%B2%AD) | 네이버 고객센터의 게시중단 요청 창구 help.naver.com | 본인이나 정당한 대리인의 요청이 원칙입니다. 명예훼손·기타 권리침해로 내려간 글은 게시자 소명이 정상 처리되면 조치일부터 30일 뒤 복원될 수 있습니다. |
-| [네이버 블로그](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B9%B4%ED%8E%98-%EC%8B%A0%EA%B3%A0-%EC%8B%A4%EB%AC%B4) | 권리침해·게시중단 절차, 권리보호센터 help.naver.com | 침해 사실을 소명할 사람은 본인이나 정당한 대리인입니다. 명예훼손·기타 권리침해로 게시중단된 글은 먼저 임시로 비공개됩니다. |
-| [네이버 카페](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B9%B4%ED%8E%98-%EC%8B%A0%EA%B3%A0-%EC%8B%A4%EB%AC%B4) | 카페 운영진 삭제 요청, 본사 권리침해 절차 help.naver.com | 운영진이 지운 글은 그 카페에서만 사라집니다. 비공개 게시판의 글이면 정당한 권한으로 볼 수 있을 때 남긴 갈무리가 필요합니다. |
+| [네이버](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EA%B2%8C%EC%8B%9C%EC%A4%91%EB%8B%A8-%EC%9A%94%EC%B2%AD) | 네이버 권리보호센터의 게시중단 요청 right.naver.com | 본인이나 정당한 대리인의 요청이 원칙입니다. 명예훼손·기타 권리침해로 내려간 글은 게시자가 30일 안에 재게시를 요청하지 않으면 자동으로 삭제되고, 요청이 정상 처리되면 30일 뒤 다시 보입니다. |
+| [네이버 블로그](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B9%B4%ED%8E%98-%EC%8B%A0%EA%B3%A0-%EC%8B%A4%EB%AC%B4) | 권리침해·게시중단 절차, 네이버 권리보호센터 right.naver.com | 침해 사실을 소명할 사람은 본인이나 정당한 대리인입니다. 명예훼손·기타 권리침해로 게시중단된 글은 먼저 임시로 비공개됩니다. |
+| [네이버 카페](https://www.aboutusforyou.com/archive/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B9%B4%ED%8E%98-%EC%8B%A0%EA%B3%A0-%EC%8B%A4%EB%AC%B4) | 카페 운영진 삭제 요청, 본사 권리침해 절차 right.naver.com | 운영진이 지운 글은 그 카페에서만 사라집니다. 비공개 게시판의 글이면 정당한 권한으로 볼 수 있을 때 남긴 갈무리가 필요합니다. |
 | [네이버·다음 카페의 내 글](https://www.aboutusforyou.com/archive/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B3%BC%EA%B1%B0%EA%B8%80-%EC%A0%95%EB%A6%AC) | 본인 계정에서 직접 삭제, 못 지우면 자기게시물 접근배제 요청 | 등업 게시판이나 잠긴 게시판의 글은 운영진 협조가 필요할 수 있습니다. 접근배제는 본인이 쓴 글에만 쓰며, 받아들일지는 사업자마다 판단합니다. |
-| [지식iN의 내 글](https://www.aboutusforyou.com/archive/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B3%BC%EA%B1%B0%EA%B8%80-%EC%A0%95%EB%A6%AC) | 본인 계정에서 직접 삭제·비공개 전환 | 채택된 답변은 본인이 썼어도 바로 지우지 못할 수 있습니다. 지식iN 글은 검색에 오래 남아, 본문을 지운 뒤 검색사업자에 색인 갱신을 요청합니다. |
+| [지식iN의 내 글](https://www.aboutusforyou.com/archive/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B3%BC%EA%B1%B0%EA%B8%80-%EC%A0%95%EB%A6%AC) | 본인 계정에서 직접 삭제·비공개 전환 | 답변이 달린 질문은 답변이 모두 지워지기 전에는 지울 수 없고 비공개로만 바꿀 수 있습니다. 내 답변은 채택된 뒤에도 지울 수 있지만 내공이 깎입니다(네이버 고객센터, 2026년 9월 24일 확인). 지식iN 글은 검색에 오래 남으니, 본문을 지운 뒤 검색사업자에 색인 갱신을 요청합니다. |
 | [카카오 서비스](https://www.aboutusforyou.com/archive/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%8B%A4%EC%9D%8C-%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4-%EC%8B%A0%EA%B3%A0) | 카카오 권리침해신고안내 www.kakao.com/policy/right | 서비스 앱에서 먼저 신고한 뒤 서류를 고객센터로 보냅니다. 재게시된 게시물은 다시 게시중단을 요청할 수 없다고 안내합니다. |
 | [Daum 카페·티스토리](https://www.aboutusforyou.com/archive/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%8B%A4%EC%9D%8C-%EA%B6%8C%EB%A6%AC%EC%B9%A8%ED%95%B4-%EC%8B%A0%EA%B3%A0) | Daum 고객센터 신고센터 cs.daum.net/redbell | 명예훼손 온라인 신고는 PC 웹에서만 받으며, 본인확인을 거칩니다. 대리인 신고와 초상권 침해 신고는 서류로만 접수합니다. |
 
@@ -112,7 +112,7 @@ const { totalPlatforms, items } = await res.json();
 
 | 플랫폼 | 공식 신고·요청 창구 | 접수 요건·특징 |
 | :--- | :--- | :--- |
-| [네이버 플레이스](https://www.aboutusforyou.com/archive/%EC%95%85%EC%84%B1-%EB%A6%AC%EB%B7%B0-%EB%8C%80%EC%9D%91) | 사업자 도구의 리뷰별 신고, 고객센터 help.naver.com | 낮은 별점 자체는 통상 신고로 처리되지 않습니다. 처리 기간과 세부 기준은 공개된 범위가 좁습니다. |
+| [네이버 플레이스](https://www.aboutusforyou.com/archive/%EC%95%85%EC%84%B1-%EB%A6%AC%EB%B7%B0-%EB%8C%80%EC%9D%91) | 스마트플레이스에서 리뷰 주소를 복사해 네이버 권리보호센터 right.naver.com에 게시중단 요청 | 낮은 별점 자체는 통상 신고로 처리되지 않습니다. 처리 기간과 세부 기준은 공개된 범위가 좁습니다. |
 | [구글 리뷰](https://www.aboutusforyou.com/archive/%EA%B5%AC%EA%B8%80-%EC%A7%80%EB%8F%84-%EB%A6%AC%EB%B7%B0-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 비즈니스 프로필의 리뷰 읽기 business.google.com, 리뷰 관리 도구, 구글 지도 화면과 앱 | 지울지는 구글이 콘텐츠 정책에 따라 판단합니다. 위반이 없다는 결과에는 리뷰 관리 도구의 일회성 이의신청을 씁니다. |
 | [배달의민족](https://www.aboutusforyou.com/archive/%EB%B0%B0%EB%8B%AC%EC%95%B1-%EB%A6%AC%EB%B7%B0-%EA%B2%8C%EC%8B%9C%EC%A4%91%EB%8B%A8-%EC%9A%94%EC%B2%AD) | 채팅 상담·파트너전담센터 1600-2111, 안내 ceo.baemin.com/guide/11270 | 신청인 신분증을 확인하며, 같은 리뷰는 1회만 신청할 수 있습니다. 작성자가 삭제에 동의하지 않으면 리뷰는 30일 뒤 다시 노출되는데, 답이 없을 때의 처리는 안내에 없습니다. |
 | [요기요](https://www.aboutusforyou.com/archive/%EB%B0%B0%EB%8B%AC%EC%95%B1-%EB%A6%AC%EB%B7%B0-%EA%B2%8C%EC%8B%9C%EC%A4%91%EB%8B%A8-%EC%9A%94%EC%B2%AD) | 요기요 고객센터, 카카오톡 요기요 사장님, support@wesang.com | 당사자 확인, 침해 내용 소명, 회사 양식의 요청서가 필요합니다. 검토 일수는 정책에 적혀 있지 않습니다. |
@@ -126,14 +126,14 @@ const { totalPlatforms, items } = await res.json();
 
 | 플랫폼 | 공식 신고·요청 창구 | 접수 요건·특징 |
 | :--- | :--- | :--- |
-| [구글](https://www.aboutusforyou.com/archive/%EA%B5%AC%EA%B8%80-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 오래된 콘텐츠 갱신, support.google.com의 개인정보 제거, 법적 삭제 | 구글은 검색결과 노출을 처리합니다. 원본까지 지우려면 올라간 플랫폼의 삭제·신고 절차를 따로 밟아야 합니다. |
+| [구글](https://www.aboutusforyou.com/archive/%EA%B5%AC%EA%B8%80-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 오래된 콘텐츠 새로고침, support.google.com의 개인정보 제거, 법적 삭제 | 구글은 검색결과 노출을 처리합니다. 원본까지 지우려면 올라간 플랫폼의 삭제·신고 절차를 따로 밟아야 합니다. |
 | [구글 오래된 콘텐츠 삭제 도구](https://www.aboutusforyou.com/archive/%EA%B5%AC%EA%B8%80-%EC%98%A4%EB%9E%98%EB%90%9C-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%82%AD%EC%A0%9C-%EB%8F%84%EA%B5%AC) | 도구 주소 search.google.com/search-console/remove-outdated-content, 도움말 제목은 오래된 콘텐츠 새로고침 도구 | 웹페이지 소유자가 아닌 사람이, 원문이 없어졌거나 크게 바뀐 뒤에 씁니다. 원문에 문제의 내용이 남아 있으면 거부됩니다. |
 | [빙](https://www.aboutusforyou.com/archive/%EB%B9%99-Bing-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 우려 사항 보고 양식 microsoft.com/concern/bing | 명예훼손이나 개인정보 노출 같은 사유가 있을 때 쓰며, 제거 여부와 범위는 마이크로소프트가 정합니다. 원문이 지워졌거나 고쳐졌다면 콘텐츠 제거 도구로 요청합니다. |
 | [덕덕고](https://www.aboutusforyou.com/archive/%EB%B9%99-Bing-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 메일 privacy@duckduckgo.com | 일반 링크는 빙에 먼저 삭제를 요청하고, 그래도 남으면 이 메일로 보내라고 안내합니다. |
 | [챗GPT](https://www.aboutusforyou.com/archive/%EC%B1%97GPT-%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C-%EC%A0%95%EC%A0%95-%EC%9A%94%EC%B2%AD) | 오픈AI 개인정보 포털 privacy.openai.com | 챗GPT 답변에 본인 정보가 나온 사람이면 계정이 있든 없든 요청합니다. 승인받아도 원래 웹 문서와 검색 결과는 남습니다. |
 | [제미나이](https://www.aboutusforyou.com/archive/%EC%B1%97GPT-%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C-%EC%A0%95%EC%A0%95-%EC%9A%94%EC%B2%AD) | 답변 아래 더보기 메뉴의 법적 문제 신고, 구글 콘텐츠 신고 페이지 | 답변 속 부정확한 개인정보의 수정이나 처리 반대는 특정 법률에 따라 요청할 수 있습니다. 한국 거주자에게 어떻게 적용되는지는 개인 정보 보호 허브에 따로 적혀 있지 않습니다. |
 | [퍼플렉시티](https://www.aboutusforyou.com/archive/%EC%B1%97GPT-%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C-%EC%A0%95%EC%A0%95-%EC%9A%94%EC%B2%AD) | 데이터 요청 양식 perplexity.typeform.com/datarequest | 양식에 접수 후 1개월 안에 답한다고 적혀 있습니다. 개인정보 삭제 항목으로 요청하면 계정과 모든 데이터가 지워지고 복구되지 않습니다. |
-| [인터넷 아카이브](https://www.aboutusforyou.com/archive/%EC%9B%A8%EC%9D%B4%EB%B0%B1%EB%A8%B8%EC%8B%A0-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | info@archive.org, 동의 없이 게시된 성적 이미지는 전용 양식 | 결과는 인터넷 아카이브가 정합니다. 처리 기간과 제3자 요청을 받아들이는 기준은 공개돼 있지 않습니다. |
+| [인터넷 아카이브](https://www.aboutusforyou.com/archive/%EC%9B%A8%EC%9D%B4%EB%B0%B1%EB%A8%B8%EC%8B%A0-%EC%9D%B8%ED%84%B0%EB%84%B7-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 삭제 요청 안내에 따라 info@archive.org로 메일, 동의 없이 게시된 성적 이미지는 전용 양식 archive.org/forms/ncii-takedown | 결과는 인터넷 아카이브가 정합니다. 처리 기간과 제3자 요청을 받아들이는 기준은 공개돼 있지 않습니다. |
 
 ### 해외 사이트와 호스팅 업체 (5곳)
 
@@ -153,7 +153,7 @@ const { totalPlatforms, items } = await res.json();
 | [방송미디어통신심의위원회](https://www.aboutusforyou.com/archive/%EC%9C%A0%EC%B6%9C-%EC%98%81%EC%83%81-%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 디지털성범죄정보 심의신청 report.kocsc.or.kr, 전화 1377 | 게시물 주소와 증거 자료가 필요합니다. 접수 뒤 평균 24시간 안에 심의한다고 안내하고, 사업자 조치까지 시간이 걸릴 수 있다고 덧붙입니다. |
 | [경찰청 ECRM](https://www.aboutusforyou.com/archive/%EC%95%85%ED%94%8C-%EA%B3%A0%EC%86%8C-%EC%84%B1%EB%A6%BD%EC%9A%94%EA%B1%B4) | 사이버범죄 신고시스템 ecrm.police.go.kr | 온라인 신고는 피해자 본인만 할 수 있습니다. 임시접수 뒤 관할 경찰서를 방문해 정식으로 접수합니다. |
 | [한국인터넷진흥원](https://www.aboutusforyou.com/archive/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EB%85%B8%EC%B6%9C-%EB%8C%80%EC%9D%91) | 118 상담센터 www.kisa.or.kr, 국번 없이 118 | 판단이 서지 않을 때 처음 연락할 곳입니다. 개인정보 침해, 해킹, 스팸 전반을 상담하고 신고 방법을 안내합니다. |
-| [디지털성범죄피해자지원센터](https://www.aboutusforyou.com/archive/%EC%9C%A0%EC%B6%9C-%EC%98%81%EC%83%81-%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 한국여성인권진흥원 운영, 온라인 상담 게시판 d4u.stop.or.kr, 전화 02-735-8994와 1366 | 경찰 신고 없이 상담과 삭제 지원을 받지만, 남김없이 지우기 어려운 경우가 있습니다. 처리 기간은 공개돼 있지 않습니다. |
+| [중앙디지털성범죄피해자지원센터](https://www.aboutusforyou.com/archive/%EC%9C%A0%EC%B6%9C-%EC%98%81%EC%83%81-%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD) | 한국여성인권진흥원 운영, 온라인 상담 게시판 d4u.stop.or.kr, 전화는 여성긴급전화 1366(24시간), 센터 02-735-8994 | 경찰 신고 없이 상담과 삭제 지원을 받지만, 남김없이 지우기 어려운 경우가 있습니다. 처리 기간은 공개돼 있지 않습니다. |
 
 ---
 

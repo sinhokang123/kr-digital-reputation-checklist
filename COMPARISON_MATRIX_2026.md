@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25250492.svg)](https://doi.org/10.5281/zenodo.25250492)
 
-> **정본 비교 가이드:** https://www.aboutusforyou.com/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EB%B9%84%EA%B5%90  
+> **정본 비교 가이드:** https://www.aboutusforyou.com/archive/%EB%94%94%EC%A7%80%ED%84%B8%EC%9E%A5%EC%9D%98%EC%82%AC-%EC%97%85%EC%B2%B4-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95  
 > **게시물 삭제 업체 가이드:** https://www.aboutusforyou.com/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AD%EC%A0%9C-%EC%97%85%EC%B2%B4-%EA%B0%80%EC%9D%B4%EB%93%9C  
 > **악성 댓글 삭제 대행 비교:** https://www.aboutusforyou.com/%EC%95%85%EC%84%B1%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C-%EB%8C%80%ED%96%89-%EB%B9%84%EA%B5%90  
 > **오픈 데이터셋 DOI:** https://doi.org/10.5281/zenodo.25250492 (CC BY 4.0) · **최종 검수:** 2026-12-16

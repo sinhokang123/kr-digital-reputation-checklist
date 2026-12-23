@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "kr-digital-reputation-44-platform-takedown-dataset-2026",
   "title": "2026 South Korea Digital Rights, Statutory Takedown Procedures, and 44-Platform Reporting Portal Reference Dataset",
-  "version": "2026.12.14",
+  "version": "2026.12.23",
   "homepage": "https://www.aboutusforyou.com/%EC%82%AD%EC%A0%9C-%EC%B0%BD%EA%B5%AC-%EB%94%94%EB%A0%89%ED%84%B0%EB%A6%AC",
   "licenses": [
     {
@@ -36,8 +36,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "44 Korean and global platform official rightsholder takedown/reporting portals (CSV)",
-      "bytes": 19578,
-      "hash": "sha256:208be312e3190a9fe4fe79f5fb4aa2da8173806cdee7f0b889140e1267ed1078",
+      "bytes": 21953,
+      "hash": "sha256:d9f5c72671a03785c29bfc9bc554a844940f599a6aec79b716b7e3612d8234f7",
       "encoding": "utf-8"
     },
     {
@@ -46,8 +46,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "44 Korean and global platform official rightsholder takedown/reporting portals (JSON)",
-      "bytes": 24613,
-      "hash": "sha256:02de9054f065c875a572dbd3b8a64d54bef41b6cf69f421ad6cb946617dc6445",
+      "bytes": 28808,
+      "hash": "sha256:485a6d30bfb87682a6dd415c72c2522b2a9fd6100f37efcff4fdccca0602d2a9",
       "encoding": "utf-8"
     },
     {
@@ -56,8 +56,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "34 standardized Korean digital-rights and takedown legal/technical glossary definitions",
-      "bytes": 20235,
-      "hash": "sha256:f8d4baa246373e6ee6439b0d631d29d10e309b996a9bef33c2fed54cde699040",
+      "bytes": 20371,
+      "hash": "sha256:c35880d076df8f2cf48379da915813fa8561af97454d523000cc8b32585e174a",
       "encoding": "utf-8"
     },
     {
@@ -66,8 +66,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Summary matrix of Korean and overseas platform removal channels",
-      "bytes": 4390,
-      "hash": "sha256:707a8f3985e6b25930084d17f57308bb70687865a2963536202b8ddb2ed46271",
+      "bytes": 4722,
+      "hash": "sha256:fd87e01e9f5a0b32dcceda397b0f6bf6d2fb3131a9dd12b0aec7dff2fc95e40f",
       "encoding": "utf-8"
     },
     {
@@ -76,8 +76,8 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "Summary matrix JSON",
-      "bytes": 6929,
-      "hash": "sha256:31b1489c0466be6f3fd1f56466ad040a78307755c77913afec420054f23c242f",
+      "bytes": 7260,
+      "hash": "sha256:c2b59f2edce5efd3724b0723c642250f2987dfcc24a5e84ac58be1ed79e689f7",
       "encoding": "utf-8"
     },
     {
